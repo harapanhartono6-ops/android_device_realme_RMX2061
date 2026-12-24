@@ -33,6 +33,9 @@ INFINITY_MAINTAINER := AminFauzi
 # Inherit some common Lineage stuff
 $(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
+# Inherit RealmeUI Camera
+$(call inherit-product, vendor/realme/camera/camera.mk)
+
 # Device identifier
 PRODUCT_NAME := infinity_RMX2061
 PRODUCT_DEVICE := RMX2061
