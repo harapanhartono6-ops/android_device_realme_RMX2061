@@ -11,7 +11,6 @@ include device/realme/sm7125-common/BoardConfigCommon.mk
 include vendor/realme/RMX2061/BoardConfigVendor.mk
 
 # Inherit RealmeUI Camera
-include vendor/realme/camera/BoardConfigCamera.mk
 
 DEVICE_PATH := device/realme/RMX2061
 
