@@ -1,0 +1,387 @@
+====================
+      DEVICE CHANGELOG - Realme 6 Pro (RMX2061)
+      Resurrected Remix 17.0 (rr-17.0)
+      Maintainer: Kitshune
+      Generated: 2026-12-25
+====================
+
+====================
+     2026-12-25
+====================
+
+   * 72f0549
+RR_RMX2061: Add ROM build changelog (20261225)
+   * ced6c97
+RMX2061: Port device tree to Resurrected Remix 17.0 (rr-17.0)
+
+====================
+     2026-12-24
+====================
+
+   * 99841f2
+RMX2061: Build realmeui camera
+
+====================
+     2026-03-10
+====================
+
+   * a372c63
+RMX2061: Allow overriding WITH_GAPPS from environment
+
+====================
+     2026-03-01
+====================
+
+   * b654448
+RMX2061: Remove forced Pixel build fingerprint
+   * b01a2d0
+RMX2061: Remove PRODUCT_GMS_CLIENTID_BASE override
+   * cc9e441
+RMX2061: Drop ship with full gapps
+
+====================
+     2026-02-10
+====================
+
+   * 75f5b8f
+rmx2061: update infinity dependencies
+   * ab8f003
+rmx2061: set NFC to true for RMX2063 user
+
+====================
+     2025-12-16
+====================
+
+   * ea30607
+RMX2061: Ship infinity with full GApps
+   * 97f891a
+RMX2061: Fix dependencies repo path
+
+====================
+     2025-10-13
+====================
+
+   * 2ba0d3f
+RMX2061: shifted to python extract-files & setup-makefiles
+   * 225291f
+RMX2061: depend on 16.0 branch
+
+====================
+     2025-09-20
+====================
+
+   * fa081e3
+rmx2061: prop: Nuke infinity device info prop
+   * 66388dd
+Revert "RMX2061: overlay: Configure aux camera for Aperture"
+   * 21cd6ff
+Revert "RMX2061:overlay: Set correct fingerprint/power button location"
+   * 2e164c8
+Revert "overlay: BiometricScheduler: Cancel operation if not idle"
+   * e203911
+Revert "RMX2061: overlay: Set side FPS properties"
+
+====================
+     2025-09-10
+====================
+
+   * 08e9902
+rmx2061: We go for Official build
+
+====================
+     2025-07-22
+====================
+
+   * 399b181
+rmx2061: Bringup for Project Infinity X OS
+
+====================
+     2025-07-13
+====================
+
+   * f3a9580
+rmx2061: Explicitly disable NFC via BOARD_HAS_NFC flag
+
+====================
+     2025-06-25
+====================
+
+   * c46a5b7
+RMX2061: Provide override prop keys
+
+====================
+     2025-06-11
+====================
+
+   * 797c6d1
+RMX2061: Bring-up for LineageOS
+
+====================
+     2025-05-24
+====================
+
+   * f09a317
+rmx2061: overlay: show all refresh rate options in settings
+   * 4a4b75d
+RMX2061: Define bootanimation size
+
+====================
+     2023-05-28
+====================
+
+   * 7f4ec2f
+RMX2061: update dependencies
+
+====================
+     2023-04-29
+====================
+
+   * 2a510dd
+RMX2061:overlays: set combined QS headers to false
+
+====================
+     2023-03-31
+====================
+
+   * 09aa2f1
+RMX2061: ship AOSP Recovery
+
+====================
+     2022-11-13
+====================
+
+   * 791efba
+RMX2061: overlay: Configure aux camera for Aperture
+
+====================
+     2022-10-10
+====================
+
+   * bc9d9bb
+RMX2061: update dependencies
+
+====================
+     2022-10-09
+====================
+
+   * 006cd76
+RMX2061: Set a default Settings.Global.DEVICE_NAME
+
+====================
+     2022-10-06
+====================
+
+   * dd840a2
+RMX2061: overlay: Set side FPS properties
+   * 79c4c2e
+RMX2061:overlay: Set correct fingerprint/power button location
+   * d272944
+RMX2061: Make device name/product prop overrides work - Props picked from Firmware RMX2061_11_C.23
+
+====================
+     2022-05-08
+====================
+
+   * f0c8587
+RMX2061: add dependencies
+
+====================
+     2022-01-14
+====================
+
+   * 7f0e467
+overlay: BiometricScheduler: Cancel operation if not idle
+
+====================
+     2022-03-28
+====================
+
+   * bba2eac
+RMX2061: Toggle support for quick tap.
+
+====================
+     2022-02-07
+====================
+
+   * 3800917
+RMX2061: Cleanup kernel modules
+
+====================
+     2022-05-02
+====================
+
+   * a861331
+RMX2061: PixelExperience bring-up
+
+====================
+     2021-11-19
+====================
+
+   * 000f691
+RMX2061: Remove prebuilts
+
+====================
+     2022-05-02
+====================
+
+   * 1220ae8
+RMX2061: Kang Notch Values from RealmeUI
+
+====================
+     2021-09-21
+====================
+
+   * 8dd8bee
+RMX2061: Enable assert on ota zip
+
+====================
+     2021-08-30
+====================
+
+   * c3fbfc0
+RMX2061: Revert blobs to C09
+
+====================
+     2021-08-29
+====================
+
+   * f60aee8
+RMX2061: Create device specific init rc file
+
+====================
+     2021-08-28
+====================
+
+   * 5223120
+RMX2061: Decommonize audio blobs
+   * c7352ad
+RMX2061: Pull eyeprotect data for NVT panel
+
+====================
+     2021-08-27
+====================
+
+   * fcf8c02
+RMX2061: Decommonize kernel modules
+   * cee02a0
+RMX2061: Decommonize sensors hals.conf
+
+====================
+     2021-08-26
+====================
+
+   * acc7084
+RMX2061: Import device specific overlays
+   * 4699867
+RMX2061: Import SVI config
+   * 3ba0274
+RMX2061: Import audio configs
+   * 8814d84
+RMX2061: Define defconfig
+   * e0bd31b
+RMX2061: Update bloblist for RMX2061
+   * 10c7f11
+RMX2061: Pull prebuilts from C18
+
+====================
+     2021-08-23
+====================
+
+   * b211d0c
+RMX2061: Convert to RMX2061 target
+   * e09bf13
+RMX2170: We are official!
+   * 9dd92a8
+RMX2170: Switch to august build fp
+
+====================
+     2021-08-02
+====================
+
+   * 15a7d58
+RMX2170: Error out if vendor makefile doesn't exist
+   * 4c8d07d
+RMX2170: Force build fingerprint
+   * 7f1b723
+RMX2170: Update to july build fingerprint
+
+====================
+     2021-07-25
+====================
+
+   * aa07664
+RMX2170: Force prebuilt kernel
+
+====================
+     2021-07-18
+====================
+
+   * 9da59b3
+RMX2170: Ship fod animations
+   * a09e570
+RMX2170: Ship core gapps
+   * d5c3f40
+RMX2170: Update fingerprint to july
+
+====================
+     2021-07-16
+====================
+
+   * 65ddc7d
+RMX2170: Cleanup unused blobs
+
+====================
+     2021-07-06
+====================
+
+   * a5206aa
+RMX2170: blobs: Cleanup some blobs
+
+====================
+     2021-06-30
+====================
+
+   * bb29617
+RMX2170: Build with gapps
+
+====================
+     2021-07-04
+====================
+
+   * 0ef3863
+RMX2170: Add Pixel 4 XL fingerprint
+
+====================
+     2021-06-20
+====================
+
+   * 8fec9a5
+RMX2170: Add prebuilt kernel and DTBO
+
+====================
+     2021-07-04
+====================
+
+   * 08072f9
+RMX2170: Import Goodix fingerprint blobs
+   * 4b313de
+RMX2170: Import oppo HIDL hals
+   * 2fad5ff
+RMX2170: Import sensor hal
+   * 46af80a
+RMX2170: Import firmware files
+   * 068b8b7
+RMX2170: Import display calib data configs
+   * 46034ce
+RMX2170: Import camera blob
+   * 5d7e801
+RMX2170: Import DSP blobs and modules
+   * 5339b27
+RMX2170: Import device specific audio blobs
+
+====================
+     2021-06-21
+====================
+
+   * a15917f
+RMX2170: Initial device tree for Realme 7 pro
