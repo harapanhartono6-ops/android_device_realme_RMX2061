@@ -1,0 +1,2536 @@
+====================
+     12-20-2026
+====================
+
+   * frameworks/base
+7d2322133baf spoof: Reset GMS TapAndPay wallet state in-process on GMS startup
+aa51bb45f2bf PixelDeviceRepository: Default PIF bootstrap to Canary while keeping existing DEV configs
+3ab7415d5045 spoof: Skip :DEV/ OTAs in Beta PIF fetcher and default spoofVendingFinger off
+5756e36346a4 SystemUI: RR Island: Let Remixer's stage take the text colours
+f6c5c630ccf8 SystemUI: RR Island: Colour queue song lengths as times
+689ed3145711 SystemUI: RR Island: Keep a filled button's label readable
+
+   * manifest
+dede9d5 manifest: Track RR's Recorder
+
+   * packages/apps/Remixer
+b7891fb Remixer: Trigger in-process GMS TapAndPay reset from Reset Wallet & RCS
+fc89089 Remixer: Remove Developer Preview PIF channel option for all devices
+9496464 Remixer: Island: Show the text colours on the stage
+
+====================
+     12-19-2026
+====================
+
+   * bionic
+11fd7ec41 custom_rom_hide: Serve .build.fingerprint from its own staging prop
+
+   * frameworks/av
+aeba6cb570 CameraProviderManager: Propagate HAL failures in torch strength control path
+eb007ea6fd CameraProviderExtension: add enabled bool and always set torch
+10d73b0220 CameraProviderExtension: Reset strength level on torch off
+b3cbd9579b CameraProviderExtension: Update mTorchStrengthLevel with new level
+28fa045046 CameraProviderExtension: Return BAD_VALUE for invalid strength level
+9ef9f7be78 CameraProviderExtension: Use weak linkage for default implementations
+57ea60c767 CameraProviderExtension: Inject strength in fixupTorchStrengthTags
+260c240387 camera: Add extension to control torch light strength
+
+   * frameworks/base
+72b08e2be8f7 SystemUI: apply per-user text colors to Island pills and expanded cards
+752fcba90d9b SystemUI: Support independent QS and notification label colors
+d29358d1ca75 SystemUI: Now Bar: Remove a card that closes before its first frame
+d13b25b8fc6c SystemUI: RR Island: Remove a card that closes before its first frame
+bc1f22046146 UriGrantsManagerService: Let RR's bug report app share its reports
+eaefbf3ccaee ImeBackAnimationController: Skip a cancelled insets controller
+03a2ea032a54 ActivityManager: Never freeze MediaProvider
+62c230c22227 SystemUI: Build the Edge Light glow gradients once
+56dd2f93d48a SystemUI: Check for high end graphics once in the island glass
+587f0e0261f3 BatteryService: Read the gauge's full charge every five minutes
+25a7c4ca7600 SystemUI: Keep the charge sampler running while reports are off
+85398656c506 SystemUI: Read back arrow settings from the cache
+e492ae5bdf74 SettingsProvider: Look up sandbox spoofing only for the settings it covers
+b75a93105e6a spoof: Fix CertProcessorService attestation and PIF staging
+4c47579a402d PlayIntegritySpoofService: Spoof Play Store fingerprint by default
+c5447c0581f3 core: trickystore: Implement the keystore2 certificate post-processor
+7a24c37734b9 core: trickystore: Restore hardware generateKey for LEAF_HACK attestation
+2aa32ca1aae7 base: End Tensor spoofing when its timed deadline passes
+dc04b20d2a18 core: res: Pin private material colors to Pixel resource IDs
+4afc45c8d82c core: Make CHARGE_OPTIMIZATION_MODE readable for pixel agent
+464dfa24c620 SystemUI: RR Island: Draw a sample card for Remixer
+1064859d0df5 SystemUI: RR Island: Clear the notification on a swipe
+7ba7edb0ba44 SystemUI: RR Island: Keep chosen apps off it
+0b5e5b6c8c78 SystemUI: RR Island: Tint it with the album
+802417106be4 SystemUI: RR Island: Add a prism rim
+abdf5a42d0e3 SystemUI: RR Island: Show what plays next
+2516deb7af91 SystemUI: RR Island: Name the app beside the camera
+fe0b73711e02 SystemUI: RR Island: Let a bouncy card pass its edge
+6a81ce4a89dd SystemUI: RR Island: Choose how its springs feel
+5b62495ffa53 SystemUI: RR Island: Keep glass upright as a card leaves
+86946dce827c SystemUI: RR Island: Five more ways to send a card off
+c18d87df0dd9 SystemUI: RR Island: Feed the bars and the card from the tap
+533edf810d72 SystemUI: Pulse: Share one audio tap
+bde2c6f772fc SystemUI: RR Island: Draw the spectrum without allocating
+662bf58511ed SystemUI: RR Island: Colour the spectrum
+0069a8007571 SystemUI: RR Island: Draw music in twelve styles
+ce318aca25af SystemUI: RR Island: Read the new options
+3b845b2164ad SystemUI: Add a Circadian tile that steps through the warmth
+f4ef3478a350 ImageReader: Take the OOS 16 releaseBuffer in the Oplus consumer
+d029d4a3f19f SettingsProvider: Let a device allow a privileged app one Secure key
+
+   * frameworks/native
+67cde29e9d CompositionEngine: Drop a single cached layer's texture when it updates
+
+   * packages/apps/Remixer
+e402fb8 Remixer: add resettable Island text colors and follow QS option
+96fe671 Remixer: add resettable QS and notification text colors
+ae85156 Remixer: Hide Developer Preview PIF channel option on Google Pixels
+
+   * system/security
+8045f57e keystore2: Avoid RKP post-processing timing side-channel
+79239bb4 keystore2: Add keybox certificate post-processor fallback
+
+   * vendor/rr
+247f22bb config: Map TARGET_CAMERA_SERVICE_EXT_LIB to libcameraservice
+
+====================
+     12-18-2026
+====================
+
+   * frameworks/base
+180c3ca9f8c0 WallpaperService: Keep the default dim on a borderline wallpaper
+de0843b52f05 services: Bypass charging: Hold from 50 % on Lineage charging control
+c6cb3717f3cf SystemUI: Nightstand: Show a newly picked face right away
+
+   * lineage-sdk
+f8615183 health: Run charging control callbacks on its own thread
+
+   * packages/apps/Dialer
+8aa6d0835 Dialer: Don't crash on calls before the first unlock
+
+   * packages/apps/GameSpace
+b82e5a8 GameSpace: Don't crash when the danmaku listener is gone on connect
+
+   * packages/apps/Launcher3
+8393418824 Launcher3: Round the app drawer sort menu
+567d389490 Launcher3: Hidden apps: Toggle App Lock from the lock icon
+
+   * packages/apps/LineageParts
+c00206c LineageParts: Clamp the charging limit slider
+
+   * packages/apps/Recorder
+6fccae1 Recorder: Play a recording in place when no app opens it
+
+   * packages/apps/Remixer
+2ed909d Remixer: Island: Add Remixes
+8cf8d29 Remixer: Island: Open a card on the stage
+fcdcc6a Remixer: Island: Pick apps that never show
+71dffd2 Remixer: Island: Add the prism rim, album tint, app name and Up next
+8802d56 Remixer: Island: Pick how cards leave and springs feel
+adf0831 Remixer: Island: Add a Music bars section
+ebe8d0e Remixer: Nightstand: Say why the face can't change over the system clock
+4a45a21 Remixer: Don't leave the About storage tile blank
+cd71057 Remixer: Explain the dark theme tile under Battery Saver
+
+   * packages/apps/Settings
+6d90d7880bb Settings: Open Circadian eye comfort by action
+
+   * vendor/gms
+faea63de gms: Point Settings at Google's avatar picker
+
+====================
+     12-17-2026
+====================
+
+   * bionic
+4c193f7f2 custom_rom_hide: Hide RR from MyINFINITI again
+
+   * frameworks/base
+0f648002310c spoof: Remove EACCES-failing manual wallet file clear observer in RrSpoofManager
+b045ae067ff0 services: Eliminate main-thread IPC/sysfs and listener leaks in spoof, bypass, and tilt
+a03b36c7200e SystemUI: Optimize Nightstand, Depth AOD, MinMode, and ChargeReport lifecycles
+84750a94fc19 SystemUI: Optimize Dynamic Island, Liquid Glass, and EdgeLight shaders and caching
+
+   * manifest
+84c0bcc manifest: Track Sandbox and App Lock
+
+   * packages/apps/Remixer
+01cd64f Remixer: Fix Reset Wallet & RCS using PackageManager user-data and cache APIs
+4163b85 Remixer: Optimize About sysfs reads, BackArrow idle fps, and Sandbox icon cleanup
+
+   * packages/apps/Sandbox
+f04eac4 Sandbox: Downscale cached app icons and deduplicate GID IPC
+
+   * vendor/gms
+e31cfec3 gms: Let the Google app send At a Glance cards
+
+   * vendor/rr
+f3761b38 SimpleDeviceConfig: Point Now Playing at the current song lists
+
+====================
+     12-16-2026
+====================
+
+   * bionic
+1659cad54 custom_rom_hide: Leave MyINFINITI alone
+
+   * frameworks/base
+26ab27009f81 spoof: Enable PIF DEV spoofing/auto-fetch and ro.board.api_level=32 on Pixel 8+
+805e21925f82 spoof: Default bootstrap to DEV, pin SDK 32 on DEV, and fix auto-refresh clobber race
+0a2302d1c0ba SystemUI: Show the long swipe action in the back bubble
+4e7dc8df9802 base: Default the edge long swipe to the volume panel
+5839a6a1a9e9 core: Add more device key actions [2/3]
+bde763c5f4e2 SystemUI: Let the launcher send long swipe key presses
+20862d8825b3 base: Allow to customize bottom corner swipe up action [2/4]
+37ca7a85f6c3 PhoneWindowManager: Leave recents double tap off by default
+bc904fecf8de base: Add customization for double tap recents key [2/3]
+
+   * lineage-sdk
+28783f2a Add more device key actions [1/3]
+5dfa9fd2 lineage-sdk: Allow to customize bottom corner swipe up action [3/4]
+b88e0b27 sdk: Recents double tap does nothing by default
+0569dc7d sdk: Add customization for double tap recents key [1/3]
+
+   * packages/apps/Launcher3
+4f1f04ac05 Launcher3: Redraw the taskbar when its overlays change
+341a405ed2 Launcher3: Show arrow keys in the 3-button bar while typing
+17d1e45d77 Launcher3: Tint the 3-button bar with the accent
+0b6316f11d Launcher3: Let the 3-button bar be slim or tall
+dd9f94b844 Launcher3: Run the picked bottom corner swipe action
+dbcdeea3b3 Launcher3: Let the key policy see recents double taps
+
+   * packages/apps/LineageParts
+a0ac7ab LineageParts: Default the edge long swipe to the volume panel
+d0a4d89 LineageParts: Add more device key actions [3/3]
+aae8dd6 LineageParts: Add a bottom corner swipe action
+68b39b9 LineageParts: Add a recents double tap action
+
+   * packages/apps/Remixer
+3f8d80c Remixer: Enable PIF auto-fetch and normal config management on Pixel 8+
+57263d9 Remixer: Match the Button style page to its design
+fba229f Remixer: Default PIF channel to DEV and guard manual fetches from auto-refresh overwrite
+e26f57a Remixer: Add the long swipe to the Back arrow page
+31351b1 Remixer: Add a Button style page for the 3-button bar
+3595cf9 Remixer: Add a switch to swap back and recents
+
+   * packages/apps/Settings
+c1bb853a9ea Settings: Declare the Remixer Button style page
+
+   * vendor/extras
+22f2342 extras: navbar: Install the Pixel Launcher styles in their own folders
+da61648 extras: themes: Ship the navbar icon styles
+55c86a7 extras: navbar: Add the Remix and RR logo styles
+8f721fa extras: navbar: Build the CharaROM, CypherOS and Iconify styles
+a3c4cb6 extras: navbar: Size the CypherOS styles for the taskbar
+62f78a8 extras: navbar: Give the Pixel Launcher styles their own packages
+4750a31 Icon Packs: Move from drawable-anydpi to drawable
+b961467 Initial Commit
+fb2080f themes: Vectorize navigation bar themes
+fdf8af2 themes: Initial navigation bar themes
+c2ec980 addon: add Moto (Modern) Navbar style
+7417b0b extras: Add Navbar themes for Pixel Launcher
+58f05e8 extras: Adapt navbar styles target package
+8e0d4c5 extras: Introduce navbar styles
+
+   * vendor/gms
+b722bc1d gms: Ship the navbar icon styles for Pixel Launcher
+
+====================
+     12-15-2026
+====================
+
+   * bionic
+7c0eb973b custom_rom_hide: Add prop to make TrickyStore and PIF optional [1/5]
+
+   * frameworks/base
+a70f20b7fe51 spoof: Pin ro.board.first_api_level=32 for :DEV/ profiles above SDK 32
+e18a7157e193 SystemUI: Now Bar: Keep a song while it buffers or skips
+e177445b9ba6 spoof: Add Developer Preview (DEV) fingerprint fetcher and fix Android 18 discovery
+351e15880552 spoof: Remove automatic official keybox fetching
+7fbaf3867dfd spoof: Add Attestation Mode, DEV fingerprint support, and Wallet/RCS recovery
+b33378ba6ff1 SystemUI: Let two rows keep clear of the camera
+13d45bbfc6bf SystemUI: Add a big day clock to two rows
+baf10e683924 SystemUI: Add a battery level line under two rows
+d45b51b43ac3 SystemUI: Give network speed a soft pill in two rows
+f2460cbae661 SystemUI: Let network speed and weather take the top row
+79efc04a970a SystemUI: Put the network icons beside the battery in two rows
+ad0a7b4f14ac SystemUI: Stack the date under the clock in two rows
+388564a6b98c SystemUI: Add a gap between the status bar's two rows
+3b1da37aff8d spoof: Seed the PIF and TrickyStore switches from ro.rr.spoof.*
+871f178d38c1 spoof: Add prop to make TrickyStore and PIF optional [3/5]
+75ab4f1ac1df PixelDeviceRepository: Read beta OTA metadata from anywhere in the zip
+660edcc3ea53 PixelDeviceRepository: Probe unlinked QPR beta pages
+ee97f3e3309d PixelDeviceRepository: Order Pixel profiles by attestation chain and freshness
+2bede4b3080d PixelDeviceRepository: Don't lose devices from the Canary and Beta lists
+38a88dea9b96 PixelDeviceRepository: Fall back to Beta when Canary has no live print
+70b410dd0025 PixelDeviceRepository: Update fallback profiles
+7b2595d730a2 PixelDeviceRepository: Add Beta channel and track release of profiles
+
+   * packages/apps/Remixer
+19af980 Remixer: Add the power menu items to Misc
+f075328 Remixer: Make every page searchable
+66f1721 Remixer: Add Developer Preview (DEV) channel to Play Integrity Fix
+6aa7add Remixer: Remove official keybox auto-fetch and use user-imported keyboxes only
+94951dd Remixer: Add Attestation Mode and dedicated Play Store & Wallet/RCS resets
+ce2c69f Remixer: Add the big day clock to two rows
+4f42c47 Remixer: Add presets, speed on top, traffic pill and battery line
+bd8cff3 Remixer: Add row gap, time over date and network on top to two rows
+834f34f Remixer: Redesign the two rows page
+6722bfe Remixer: Add prop to make TrickyStore and PIF optional [4/5]
+ecbce4f Remixer: PlayIntegrityFix: Use the framework's profile order
+6c81009 Remixer: PlayIntegrityFix: Add channel picker and show Android version
+
+   * packages/apps/Settings
+bb0d226aeea Settings: Link the power menu items from the power button page
+df1fb46a807 Settings: Declare the Remixer search trampoline
+
+   * vendor/rr
+7b2869e8 rr: Let a device leave out Aperture
+
+====================
+     12-14-2026
+====================
+
+   * frameworks/base
+0c0158a6f795 trickystore: Detect legacy Keymaster HIDL version for attestation
+02ced4753fdc AxSpoofManager: Don't auto-target new installs by default
+d087bef33015 SystemUI: Split the lock screen's status icons in two rows too
+e1e376b8d167 SystemUI: Let two rows hold more notification icons
+f0db900e3fc4 SystemUI: Keep the end side's weather and traffic in the battery's row
+ca8d896f3537 SystemUI: Give the dual status bar its options
+e786e469e7b2 core: trickystore: Report legacy Keymaster attestation version without a KeyMint HAL
+bdf87b2fb3b6 core: trickystore: Cap attested version below the module-hash gate
+260395cb2ec4 core: trickystore: Align attested OS version and patch with the spoofed build
+54c73a0f12fc core: trickystore: Attest a current KeyMint version for generated leaves
+985302d5e4b9 TrickyStore: reject oversized and entity-bearing issuer XML
+ef32d0efa412 SettingsProvider: restrict issuer keybox reads to the system UID
+3feef06f08c5 TrickyStore: isolate the TEE probe keystore alias
+308a10fb22db TrickyStore: keep RSA-OAEP MGF authorizations on imported keys
+8054e6154c85 keystore: Re-sign pre-existing attested chains for all TrickyStore targets
+abd1c6aeec73 spoof: Align AxSpoofManager keybox URL with Evolver and reset revocation metadata
+cf20091b9dd1 core: trickystore: attest the current month when patch config is blank
+b945df645fd2 SystemUI: Island: Measure the bar's halves by their rows
+06ffb9f0b2c7 SystemUI: Lay the dual status bar rows out in place
+a6a9a603e59e SystemUI: Simple dual statusbar row mod [1/2]
+
+   * packages/apps/Launcher3
+29d6741982 Launcher3: Send the taskbar recents tap to slim and spin recents
+
+   * packages/apps/Remixer
+ec22de1 Remixer: TrickyStore: Default auto-add new apps to off
+92f9946 Remixer: Give the status bar's two rows a page of options
+1c2e246 Remixer: Let segments show a title and keep their own values
+7ff4bcb Remixer: Share the Island page's stage and pills
+f67de60 Remixer: TrickyStore: Read the revocation list as Evolver does
+b902a7e Remixer: TrickyStore: Import keybox XML files only
+7f04ef7 Remixer: TrickyStore: Let a fetch replace an imported keybox again
+0aae206 Remixer: Move Sandbox Apps to Security & privacy
+f136119 Remixer: Say what the status bar's two rows hold
+b20ee57 TenX: Simple dual statusbar row mod [2/2]
+53cea85 Remixer: Match the Sandbox page to the hub
+
+====================
+     12-13-2026
+====================
+
+   * frameworks/base
+ecf0044e7536 base: Skip sandbox work while nothing is sandboxed
+94c7126a7708 base: Let a sandbox quiet an app's notifications
+ecc072820f78 [ax_sandbox] adding axion sandbox support
+7307486b3fbc Island: Ask BatteryManager for battery health
+a02ab0b19894 BatteryService: Report the gauge's health and full charge
+ef256ce65798 BypassChargeController: Read battery health from the gauge
+40d3ef90780b SystemUI: Depth: Give the clock back while the keyguard shows its small clock
+12b72bfeb3a8 SystemUI: Color Lightning with the accent
+1cca3d48b4d9 SystemUI: Schedule nightstand window edges with an alarm
+8e5c71a01a2c SystemUI: Skip unchanged redraws and per-frame allocations
+501270bd916e SystemUI: Build the Lightning shader once
+2fc5c5f1e41a SystemUI: Blur the music card backdrop once
+10e8b6551b6a SystemUI: Rasterize island bubble icons once
+463fb1541dd1 SystemUI: Listen for edge moments only while Edge Light is on
+821bef9be071 services: Read MinMode's setting before taking the WM lock
+90546c8dc489 services: Circadian: Apply Night Light changes on the display thread
+e6deb969ea33 services: Circadian: Tick only inside the ramps
+a93f39c8dc6e services: Share sustained performance between Overdrive and windows
+64b2b9afddc3 services: Drop the unread power_mode_perf property
+fd6ab6ac81df services: Bypass charging: Only use a configured node
+00d274d39b04 services: Bypass charging: Resolve the backend on the service thread
+560bf860d34a services: Bypass charging: Idle when unused, retry a failed release
+5ad24e918377 core: Share one battery health reader
+be972ed7a1f6 SystemUI: Move MinMode's task lookups off the main thread
+c605388c0815 SystemUI: Show the SoC limit only where bypass works
+60f865798162 SystemUI: Read island charging telemetry off the main thread
+bd814e152372 SystemUI: Read island settings from the settings cache
+d9be5db3e21b SystemUI: Pulse ringing edge moments at a low frame rate
+08a111129c58 SystemUI: Keep the edge moment window between moments
+8d73cc37cf7d SystemUI: Close island card content when its window fails
+ff3864a6ef68 services: Stop the game session for the user that started it
+ea67f5115833 fwb: SystemUI: Depth: Add monochrome silhouette Full-Screen AOD transition
+6482b80884dd fwb: SystemUI: Nightstand: Add Standby Motto & Modernist split-clock faces
+ed0faacf5e4b fwb: SystemUI: Liquid Glass: Add AGSL optical refraction & chromatic dispersion uniforms
+1f15e8419fda ColorDisplayService: Publish anti-flicker support
+0f6d909d3408 SystemUI: RR Island: Drop the hotspot and recorder switches
+7d874a89b484 SystemUI: RR Island: Make stack swipe opt-in
+a94b05b3aaa6 fwb: SystemUI: RR Island: Add Keep-Expanded mode, press-stretch spring & hotspot/recorder pills
+7a8754af8016 fwb: SystemUI: RR Island: Add multi-capsule stack & horizontal swipe-cycle
+e152aa4883d9 fwb: ColorDisplayService: Add smooth Circadian Kelvin ramp & low-nit eye curve
+5c41d8a9bf62 fwb: SystemUI: Add Bypass Charging QS tile & SoC limit Island telemetry
+
+   * manifest
+01ee8f1 manifest: Track RR's system/core
+81198ce manifest: Track RR's system/security
+
+   * packages/apps/Launcher3
+d8b6e5db40 Launcher3: Theme the whole drawer with themed icons
+
+   * packages/apps/Remixer
+a8cd000 Remixer: Add the Sandbox Apps page
+4c3e805 Remixer: Charge reports: Redesign the page
+f7396cd Remixer: About phone: Read battery capacity from the health HAL
+b5c5bc5 Remixer: Depth: Show the legend's values
+2dd6215 Remixer: Draw the Lightning icon in crimson
+774bed0 Remixer: Backup: Skip the charging animation preview
+67f547e Remixer: Charge report: Read battery health from the framework
+cf8cb05 Remixer: Gaming: Show the SoC limit bypass state
+5284966 Remixer: Island: Read the stage as the current user
+789ed20 Remixer: Liquid Glass: Drop the duplicate edge and dispersion sliders
+716c0e3 Remixer: Eye comfort: Take anti-flicker support from the framework
+3ff6a72 Remixer: Island: Drop the hotspot and recorder switches
+cb64d80 Remixer: Island: Stack swipe off by default
+636f2ed Remixer: Display: Add Circadian Eye Comfort schedule & PWM preference bridge
+ceeafa0 Remixer: Depth & Nightstand: Add Full-Screen Depth AOD and Motto options
+2de2128 Remixer: Liquid Glass: Add Refraction, Dispersion & Edge Thickness sliders
+5037ecb Remixer: Island: Add stack gesture & Keep-Expanded controls
+c8e44cd Remixer: Charge Report: Add 70-100% SoC limit & battery cycle health header
+
+   * packages/apps/Settings
+118080c5139 Settings: Battery info: Take maximum capacity from the gauge
+
+   * vendor/extras
+23c2b13 ax_compose: Tag app list entries with a user
+7751511 sandbox: Keep a quiet-notification list
+99a5401 sandbox: Add a setting to lock the Sandbox app [1/2]
+b3a01f7 sandbox: Keep unlocked freeform apps unlocked under ON_LEAVE
+e439068 sandbox: Log why an app lock prompt is shown or skipped
+ca12e59 sandbox: Never unlock an app just because it is in a floating window
+7c28062 sandbox: Show the lock prompt for apps in a freeform window
+c978569 sandbox: Do not stall the launch transition for locked apps
+6605cf6 sandbox: Relock on home/gesture navigation and keep the task alive
+651fddd sandbox: Fix app lock relock modes and unlock latency
+801ce5d sandbox: Prevent spoof settings save and reload races
+a8c92c7 Refactor sdk sandbox
+f7fed63 [ax_sandbox] updating password prompts ui | animations
+d77ddc0 [ax_sandbox] axion sdk migration
+b03156a [ax_sandbox] adding sandbox shared code
+
+   * vendor/rr
+7faf0dec rr: Build Sandbox and App Lock
+
+====================
+     12-12-2026
+====================
+
+   * bootable/recovery
+d75574e3 recovery: Show the logo and install progress on the log screen
+54b66d69 recovery: Drop the version number from the info card
+b19df0cd recovery: Resurrected Remix redesign
+
+   * build/soong
+65b3ba35b java: run metalava on copies without method bodies
+6cba17327 android: rule_builder: make every sandboxed rule a restat rule
+5c2aac85e soong: Tag builds signed from vendor/rr-priv as release-keys
+4312fd86d soong: Show the RR version in the lunch banner
+cf08b1a65 soong: Keep system partition fingerprint desc in sync
+04cf9e3aa soong: Keep system partition fingerprint in sync
+a0d63780f soong: Give every build a fresh build date
+400019576 soong: Allow the LMODroid freeform boot jar packages
+e39ebe6be soong: Allow the Oplus boot jar packages
+c3872b1c2 soong: Follow vendor/rr and allow coloros inner packages
+
+   * frameworks/av
+a2332952f2 audio: Check MODIFY_AUDIO_ROUTING permission for per-app volume
+50531f7661 audio: Remove UID check from per-app volume commands
+b7b384797f [per_app_volume] av: support per-app volume [1/3]
+5d77a4ce14 libaudiohal: Optionally zero AIDL effect buffers on allocation
+8a5495f9e7 libcameraservice: Drop the capture result debug logging
+50a3a82897 camera: Conditionally silence vendortag missing errors
+eef25c338a libcameraservice: Get the camera extension object by symbol
+59024115cf bqhelper: Let encoder input surfaces use more than 64 buffers
+58aff71b06 camera: fix Google-Lens->back provider deadlock on shared rear sensor
+8bd892c728 Extends "Camera: Skip stream size check for whitelisted apps"
+4329f8e345 libcameraservice: Add support to set vendor tag with client package name
+0996f059bc libcameraservice: Allow non-monotonic still-capture timestamps
+c8510143db libcameraservice: Hand libcsextimpl its factory object directly
+0886f00787 camera: Provide fmt::v11 symbols for libcsextimpl
+636a807af3 Implement Oplus user data handling for HDR
+7a7bda8ace libcameraservice: Conditionally allow bypassing camera buffer error if frame timestamp is decreasing
+d8c703f432 CameraService: Add OnePlus camera extension support for zoom
+fffde8ed19 Revert "Remove libheif source directory"
+6d9bea2a39  HDR FIX. Enhance MPEG4Writer to handle Oplus user data with custom 'oplu' metadata atom in MP4.
+9605196001 Add Oplus user data member to StagefrightRecorder
+f712e914fc Add kKeyOplusUserData to MetaDataBase.h
+69cd9f669f Add some logging
+
+   * frameworks/base
+3e82d6fd66cd SystemUI: Drop an unused string
+bc2622ea14fa services: GameSpace: Clear a stale held refresh rate at boot
+4851cf856df7 SystemUI: Add the Lightning charging animation
+5a6335cf63c6 services: GameSpace: Replace the performance boost with game profiles
+bdf21a86a80f services: GameSpace: Clear a stale game state at boot
+36a96a964762 SystemUI: Add the in-game notification glow
+0f32a634b0ee SystemUI: Add alert and media edge light moments
+af3a794cb612 services: BypassCharge: Keep a device app's hold with the screen off
+8de7c8fca516 services: BypassCharge: Clear a stale device request at boot
+a1c743779533 services: BypassCharge: Publish support in the boot phase
+5a006c50da21 SystemUI: Fall back to paint when the edge shader fails
+ee9abf0760a8 SystemUI: Add edge light color presets
+82e4cb623f04 SystemUI: Draw edge light moments with a shader
+b916eea47c4d services: GameSpace: Leave bypass charging to the bypass service
+a4adc7ba47ce services: Add the bypass charging service
+27c84c9cece6 core: Add config_gameOverdriveSupported
+e2f5f808f36e core: Add BypassChargeController
+86d75e2c2271 RrSpoofManager: Clear a stuck tap-to-pay failure once
+db1a4168c388 SettingsLib: Use Pixel 5G UC/UW icons
+6d19e36af65e SystemUI: RR Island: Fill the battery ring on plug-in
+c36d56ed8f31 SystemUI: RR Island: Dot the battery ring's head only while charging
+a74992f99827 SystemUI: RR Island: Show a sample pill while sizing it
+c33286665bd1 SystemUI: RR Island: Add a battery ring around the camera
+5bb065ccdc36 SystemUI: RR Island: Add a vertical position
+9799202793b6 SystemUI: RR Island: Draw the real status bar on the stage
+989ddf83dfbf SystemUI: RR Island: Stop the pill at the camera
+62000eb13f6d SystemUI: RR Island: Fit the pill in a bar without a cutout
+cf477492e5f0 SystemUI: RR Island: Keep the lens on the camera
+7603a044b769 SystemUI: RR Island: Read the camera from the cutout path
+bf91e4737d45 NMS: Keep a dialer's call notification during the call
+c8655e7196e2 SystemUI: Escape the percent in the ja and ko Nightstand battery label
+982cec4fcc6c base: Add more translations
+615fd69c1bb9 SystemUI: Pulse: Follow the music into Android Auto
+453fcde1d159 SystemUI: Give the Island's Now Playing the song's cover
+bb32db25e6df SystemUI: Let the lock screen pick its Now Playing icon
+8683e70dc48a SystemUI: Draw an Island card's glyph when it has no picture
+501391fad19f SystemUI: Keep AOD MinMode working with screen-off styles and AOD off
+6ac68c25b94e SystemUI: Keep Origin QS tiles round with a picked fill
+fb0d8ad1fda7 LockPatternUtils: Decrease minimum pin length for auto confirmation
+09c9a6f300e2 SystemUI: Let the picked screen-off style play with Always-on display
+d897493ba412 services: Add the RR styles, speed and shuffle to screen off
+169311d01962 services: Draw the RR screen-off styles in ElectronBeam
+81255950ae4f core: Add the RR screen-off shaders
+746875d5e281 services: Fix Blackhole screen-off animation
+236fc8e17f85 services: Add Blackhole screen off animation [1/2]
+423631834b3e services: Add Iris, Desaturate and Shutter screen off animations
+832fcf97b8e7 services: Fix custom screen off animations for A17
+62c786d9ebb8 fwb: Screen off animations [1/2]
+7907e35852ae core: Use the primary color as the dark legacy accent
+2eac54d7c369 SystemUI: Add a vivid accent for presets and custom accents
+82a588b1bbfe SystemUI: Color the status bar icons with the accent or a custom color
+f9f3ac47f862 SystemUI: Draw the back arrow in the picked style
+58da90b7653c SystemUI: Add the back arrow style set
+c490a416c171 [axion_sysui] back gesture UI changes
+990052fa51e2 SystemUI: Keep the Now Playing song on the lock screen
+4f05485e28c5 Optional haptic feedback on back gesture [1/2]
+05f70e257bc5 Allow to hide arrow for back gesture [1/2]
+2d54688a6be8 SystemUI: fix inverted back gesture dynamic threshold range
+af2433983254 SystemUI: Stop inverting back arrow on left edge
+e90efce58974 SystemUI: Disable Scale back when opening QS panel
+265284dcdfdb RrSpoofManager: Keep Wallet offline until spoofing is ready too
+6d76cb801a12 SoftwareMusicHal: Serve Now Playing without a sound trigger HAL
+d9be32cab929 SoftwareMusicHal: Trigger on music heard by Qualcomm's audio DSP
+b73e843a8c68 SystemUI: Open the Classic volume panel's ringer drawer downward
+0d5e160cb146 SystemUI: RR Island: Read a box cutout as a round hole
+2ed1e7986d82 VoiceInteraction: Move saved ASI recognizers to the default once
+0776805360e5 SoftwareMusicHal: Go back to the 11-03 poll
+5dde8355b07a SystemUI: Read the BT battery device under its lock
+2baadf4260c2 SoftwareMusicHal: Keep the DSP music detector listening
+6564ef0ef718 SoftwareMusicHal: Listen only while the DSP hears music
+11617795acbd SoftwareMusicHal: Listen every 45 seconds, screen off too
+690a4d6a431e SystemUI: Resize the signal and Wi-Fi icons live
+de595288bf46 core: trickystore: Let profiles read the keybox
+cc02c21fa79d SystemUI: Add an option to go home after unlocking
+0d5e65bcb675 SystemUI: Add status bar signal, Wi-Fi and battery sizes
+d1eca03b1698 SystemUI: RR Island: Add thickness slider for thinner pill height
+1a9dad0e8c4c SystemUI: Hide clock face seconds on the always-on display
+ed242d677e79 SystemUI: Fix the bubble and stylish clock faces in 24-hour time
+3377522b6c6d SystemUI: Scroll the lock screen carrier label once
+025c4a80cf0d SystemUI: RR Island: Fix the Now Bar action icon build
+e8988cfcacc7 SystemUI: Depth: Keep the notification icons in front of the subject
+e32ffd3f032b SystemUI: Load the custom AOD image off the main thread
+be30d0f951c1 SystemUI: Follow media sessions for the clock only while it listens
+bdb79737fe98 SystemUI: Apply the clock's album art color on the main thread
+b68ac70247df SystemUI: Pause Lottie clock faces on the always-on display
+0938a01bcf9d SystemUI: Guard FromGoneTransitionInteractor.showKeyguard() on GONE state
+81f3388b350c WMShell: Skip handlePackageUpdate cleanup for already-removed tasks
+3cd3883e319c SystemUI: RR Island: Load notification action icons with packageContext
+f97bbcdd1dcf DisplayPolicy: Hide navigation bar during AOD MinMode
+8140efffedb2 TrickyStore: Keep only DroidGuard native so tap-to-pay can use the keybox
+3012a56ae5e9 TrickyStore: Add an auto-target switch and wider exclusions
+c5569bf66c02 custom_rom_hide: Allow hidden packages for explicitly granted apps
+8b16f03c7be3 core: trickystore: Clarify TEE probe failure log and drop its stack trace
+5faaab0e8cc3 core: pif: Spoof the ATTESTATION fields and vendor device-id props
+5d62db7f20cb RrSpoofManager: Keep Messages offline until spoofing is ready
+c3b95737bc6b TrickyStore: Spoof Play services only for other apps
+d3cb23331e0d TrickyStore: Target Play services again, keep RCS setup native
+9d4442e57375 SystemUI: Depth: Let the user size and place the lock screen clock
+6a23ca7840e4 PixelDeviceRepository: Include Google Maps in default Pixel Props targets
+ae65ff77dac6 SystemUI: RR Island: Fix the clipboard preview and reply row build
+0711e6184737 SystemUI: Re-tint the depth subject when the wallpaper follows the accent
+69e6911455ce SystemUI: Share the depth subject lock within System UI
+03a8eda0c5d5 SystemUI: Implement AOD MinMode provider and observer
+9a41a36f48f7 SystemUI: Keep depth provider OOMs off the binder thread
+b12f0dcc2053 SystemUI: Stop superseded depth wallpaper loads before they decode
+228faa8a6a41 SystemUI: Hand the stored depth subject back to Remixer
+e1ff4828db2a SystemUI: Share the depth renderer as RRDepthViewsLib
+402fff0c2582 SystemUI: Give the clock back as soon as depth stops
+ebfa1b0857d6 SystemUI: Free the depth layers while the keyguard is gone
+b5943fd1b3c6 SystemUI: Frame the clock around the depth subject
+09de5a5b647f SystemUI: Sweep an accent rim along the depth subject on wake
+c8478ac7d920 SystemUI: Keep the depth subject as ink on AOD
+41b9bf5eb0c7 SystemUI: Lift the depth subject on unlock and fade it with the shade
+4512aa9aff76 SystemUI: Wake the depth wallpaper from the transition progress
+9045521795dd SystemUI: Float only the clock with the depth tilt
+c5dbeff1d194 SystemUI: Add the depth subject provider
+9d91abe52296 SystemUI: Move the depth wallpaper to rr_depth settings
+9a201850590f SystemUI: Rework the depth wallpaper bitmap lifecycle
+1fbbacb1a738 SystemUI: Host the depth wallpaper on the A17 lock screen
+5d49b5bbfb7f SystemUI: Fix depth wallpaper stretching after landscape sleep
+1af8c9bf6971 SystemUI: Fix stale depth wallpaper layers after wallpaper changes
+2f8e9c8dd9b9 SystemUI: Fix lockscreen Pulse visibility with depth wallpaper
+f471cc96534c SystemUI: Fix depth wallpaper covering lockscreen status bar
+29ee7e2bba41 SystemUI: Keep depth wallpaper layers in sync during zoom
+04d50e9d6795 SystemUI: Implement 3D Spatial Effect for Depth Wallpaper [1/2]
+6c082618a5bf SystemUI: Sync depth wallpaper subject with wallpaper zoom
+3d7e8e66cb35 SystemUI: Add depth wallpaper subject bottom fade [1/2]
+0b79b65516a0 SystemUI: Simplify wallpaper loading by removing dimming overlay
+f0afa7a74432 SystemUI: Fade out depth wallpaper fade out smoothly
+803c1074706d SystemUI: DynamicBar: Hide depth wallpaper when keyguard panel visible
+2763494555b0 SystemUI: Fixup Notification overlap on Depth Wallpaper
+a16c5edd3e07 SystemUI: Introduce Depth Wallpaper feature [1/2]
+d794831ea641 TrickyStore: Log how Play services attests each key
+6cddd7346574 SystemUI: RR Island: Add surface themes, rim glow strength, and expanded card density
+9cc89ab6106c SystemUI: RR Island: Add EdgeSweep color modes, AGSL prism shader, styles, and event triggers
+36bfb7f646af SystemUI: RR Island: Add Smart, Dismiss, and Pager horizontal swipe modes on expanded cards
+ce4c56cae5e5 SystemUI: RR Island: Add event-driven Cast, Low Battery, DND, and Clipboard micro-pills
+8d429bb2f04b SystemUI: RR Island: Add tap/hold remapping, auto-collapse timeout, and fullscreen Smart Quiet
+2e50d812e22e SystemUI: RR Island: Expand IslandSettings v2 contract, item fields, and native glyphs
+03695174d02b SystemUI: RR Island: Cap ScreenRecordCard dot rate, cache bar dimens, and size card top clearance
+e650687c102b SystemUI: RR Island: Reduce recompute allocations, duplicate RemoteViews inflation, and view churn
+d8080b9479a1 SystemUI: RR Island: Cache Bluetooth metadata off-thread to eliminate main-thread IPCs
+8a775c1be175 SystemUI: RR Island: Downscale MusicCard blur backdrop and optimize bitmap comparison
+397f4a618046 SystemUI: RR Island: Cache EdgeSweep shaders and scale bands by density
+48454ead788b SystemUI: RR Island: Make MusicCard SeekLine thumb-safe against card swipes
+b0c186b39258 TrickyStore: Log the attested keys Play services makes
+aeb3c212da60 TrickyStore: Log the key alias and process
+d573e4066fff SystemUI: Close the workbench with back
+6a1cc81a1a44 SystemUI: Keep the lock face when battery saver turns the AOD off
+b212ee30b002 SystemUI: Move the clock spring next to the clocks
+a255cafccb82 SystemUI: Check the Workbench app off the main thread
+4e126b806023 SystemUI: Don't relaunch the app on screen to open the Workbench
+4094ee0f3ce2 SystemUI: Open the Workbench from secondary users through the system user
+176e7c8be578 SystemUI: Let the Workbench tile close an open workbench
+5b2e3281b493 SystemUI: Hide the Workbench tile while the feature is off
+1917131e758f SystemUI: Stop watching transitions when the Workbench is off
+08b9ceda8cb6 SystemUI: Stop retrying a Workbench swap the system refused
+cb452a8cc35d SystemUI: Read the Workbench screen corners once per size
+a64bc9a9d1fa SystemUI: Swap in the AOD clock face only when it can be seen
+0c5ef1cb55e1 SystemUI: Hold the clock give-way outside the lock screen
+e96c98e9c1f7 display: Scope fullscreen HDR policy by device
+43a5ec7bd6c2 display: Restrict HDR boost to fullscreen video
+0f96165a1795 SystemUI: Allow toggling privacy indicators [1/2]
+4bd0eb25527f SystemUI: Keep faded group children invisible
+8e1817be00ef SystemUI: Keep Workbench pose when launch ends
+7d848686b46c SystemUI: Show long Origin tile labels in full
+42f3ee5c152c SystemUI: Add a Workbench exit button
+6d3711d5163c SystemUI: Remove the depth wallpaper
+cd9bfbba1777 ActivityStarter: Send Google permission controller launches to ours
+f59535ed9f85 ActivityManager: Add device-configurable cached app freezer exemptions
+6ec19e80c360 inputmethod: allow hiding navigation ime bar [1/4]
+be0af47c04c0 SystemUI: RR Island: Convert screen record countdown seconds to Int
+7047eb3e93ae SystemUI: RR Island: Add horizontal card pager and dropGlass re-tint fix
+3ac041f34ffd SystemUI: RR Island: Wire 1.2 s one-shot EdgeSweep into island and preview
+14fac69dc146 SystemUI: RR Island: Add PenguinOS EdgeSweep and LightShaders AGSL glow
+3d7f9a2c50bb SystemUI: RR Island: Qualify companion constants in card helper classes
+d1ebdd4d305a SystemUI: RR Island: Add Hotspot, VPN, Now Playing, All Pop-Ups, and Bubble Swipe
+538fd9ea0360 SystemUI: RR Island: Add ChargingCard, Fast Pair BluetoothCard, and MusicCard polish
+132ce258529b SystemUI: RR Island: Wire Screen Recording, Universal Ringer, and Stopwatch
+7e4de9067d70 SystemUI: RR Island: Expand settings, item contract, and native glyphs
+186d3801d83c SystemUI: RR Island: Add haptic feedback to music card controls
+fbfacc7961ad SystemUI: RR Island: Restore Bluetooth battery fallback
+7224040bab13 SystemUI: RR Island: Read per-bud battery and charging metadata
+28f927be6cfc SystemUI: RR Island: Add Google Fast Pair artwork metadata helper
+1af25dbc666a SystemUI: RR Island: Add RemoteViews chronometer extraction helper
+c438bc07652c SystemUI: RR Island: Add charging telemetry reader
+521a987b5084 SystemUI: RR Island: Fix call audio highlight refresh races
+ddad530022ad SystemUI: RR Island: Highlight Speaker and Mute buttons when active
+7fcbac39235a SystemUI: RR Island: Support Telegram legacy VoIP calls
+435804c47a14 Fix Up: Bad merger for Workbench Feature
+6c94753445c9 SystemUI: Cut a transparent depth subject
+887b206c3f32 SystemUI: Hide the call chip while the island has the call
+a66d81caf8ff SystemUI: Split the island pill and camera-circle sliders
+915c0b2c1e21 SystemUI: Overlay a depth subject on the lock
+213ec3d9aaaf SystemUI: Size RR Island from the camera cutout
+a35858521fd6 biometrics: Vibrate on fingerprint when the setting is on
+707d15420726 SystemUI: Keep Workbench glass translucent
+b81f1838f5cc SystemUI: Load UDFPS icons and animations from Resurrection
+bcec765119d3 SystemUI: Read the real corner for the Workbench buttons
+6c84895abcb4 Spoof: Re-sign a real Pixel leaf that still says unlocked
+333d3ee14b3a Spoof: Keep Qualcomm RKP off the boot main thread
+497210d52fbb SystemUI: Dismiss RR Island and drop paused media with no task
+d24eab10293c TrickyStore: Exclude GMS and IMS from auto-targeting
+b223db97f66b SystemUI: Let RR Island ring for a call waiting on the same notification
+148e2969290a SystemUI: Don't crash app volume binder on horizontal dialog
+870d71ebee8c SystemUI: Declare xliff namespace in evolution_strings
+a7badd4fd17b base: Add DND & Rate settings to flash on call [1/3]
+8f73314392fa base: Add Flashlight blink on incoming calls [1/3]
+8a9c0e4ba185 SystemUI: volume: appvolume: Use flat slider rows like the main panel
+8610926a940c SystemUI: Make per-app volume panel surfaces blur-aware
+5df1a7073505 SystemUI: Rebuild per-app volume panel in Compose
+c196fb1ebcc1 services: Fixing per-app volume ux
+d374cb7a1852 base: support per-app volume [2/3]
+340a07890f6b SystemUI: Let shelf icons make the lock clock give way
+8e5423bae5dd SystemUI: Wait two seconds for a workbench app to open
+4949c970ca71 SystemUI: Keep Origin tile labels off the cell corners
+2a312efd23af SystemUI: Swap the always-on clock face on a timed fade
+6cff9a69aeb1 SystemUI: Implement LG knock code unlock option [1/2]
+30709c504643 core: Remove the Origin motion switches
+a9d568be7400 SystemUI: Remove the Origin QS motion
+fe28330e6eb8 SystemUI: Restore stock back gesture trigger
+eaef75be6019 SystemUI: Restore stock toast animation
+bfff0196b5e7 SystemUI: Use vector icon for workbench tile
+ac05cf47547f SystemUI: Keep state-aware expandable sources live
+77ba495378f5 SystemUI: Dismiss RR Island with sideways swipes
+1e2764f1967b SystemUI: Trim RR QS and Island background work
+cdaaefb76015 SystemUI: Restore RR AOD and clock state
+e6aacfc741ee SystemUI: Keep clipped workbench snapshots flat
+2c2339d8be9e SystemUI: Support the Workbench settings page
+1e11aab57d4c SystemUI: Open older recent apps in the workbench
+9c755ad9a69c SystemUI: Add the Workbench quick settings tile
+ddda68ef6072 SystemUI: Open the workbench from entry points
+d1c32dad22e7 SystemUI: Animate the workbench entrance and exit
+7fee16414d95 SystemUI: Switch the workbench strip layout
+c0e0427e08b1 SystemUI: Add the next recent app to the workbench
+441a7bd9dfbb SystemUI: Hold a workbench window to pin it
+1cae168caeb8 SystemUI: Remove a workbench window by dragging it
+f5ce2c32e98b SystemUI: Swap workbench windows on the switch spring
+a5a6c0f1496e SystemUI: Trigger back at Origin's distance and speed
+fa34c8be92ab SystemUI: Keep the workbench screen off the maths
+e735cbebc629 SystemUI: Close and turn the workbench with the phone
+213b05c8bfc6 SystemUI: Draw the workbench strip of snapshots
+7cde927f05a8 SystemUI: Open the workbench with the main app in place
+3925e5675f54 SystemUI: Add the workbench keys
+a239a9aa4d97 SystemUI: Group the QS Add tray like OriginOS
+383e6dd263cd SystemUI: Add a search field to the QS Add tray
+94d32598e991 SystemUI: Let the shade take the keyboard for QS search
+94f0cb170fc5 SystemUI: Read Look face names in the roulette
+ce31f787ea4d SystemUI: Test the workbench layout maths
+536ec57a9b2d SystemUI: Add the workbench layout maths
+a6745eee5a12 SystemUI: Stretch QS sliders like Origin's control center
+a9d25d3d38a8 SystemUI: Pop toasts in with Origin transitions
+f0d742ee48dd SystemUI: Lean held QS tiles toward the finger with Origin
+479b518dc9c5 SystemUI: Stretch QS sliders past the end with Origin motion
+0223701b6836 SystemUI: Spring the clock face into the always-on display
+c6958c812dcf SystemUI: Let the clock face make room for notifications
+0157d94f655a SystemUI: Add four drawn grid clock faces
+16f4a7879ed3 SystemUI: Add the drawn digits for the grid clocks
+27e7c937ffef base: Add a Reduce motion switch
+9850a0180004 core: Add an Origin transitions switch
+9aa0ed7ab18f SystemUI: Add seven grid clock faces
+2cfb5c6c29c2 SystemUI: Bundle digit fonts for the grid clocks
+20852c58be16 SystemUI: Add the grid clock geometry
+8b3781d43963 SystemUI: Make the network card label semibold on Origin
+68cb22fed17b SystemUI: Use 12sp for the network card label on Origin
+40aec56afa10 SystemUI: Scroll QS with the Origin layout preset
+db21de316247 SystemUI: Pack QS tiles in landscape with free placement on
+81a631cf083f SystemUI: Show the always-on display on a schedule
+1ea47e49c63a SystemUI: Give the always-on display a clock face of its own
+0e5286e5750c SystemUI: Add an Origin layout preset to the QS customizer
+b5ba7dcacae5 SystemUI: Add a focus tile to QS
+fb751dcb4984 SystemUI: Let the network card's chips be picked in order
+bae5934752f7 SystemUI: Draw the network card's chips from real tiles
+c522c1bae694 SystemUI: Add a network card tile to QS
+9a23e53327fb SystemUI: Add an Origin look to the QS themes
+064a854a8000 SystemUI: Push QS neighbours when a size chip grows a tile
+5cb0f9aa911c SystemUI: Push QS tiles aside while one is dragged
+0eb6fda1f364 SystemUI: Add an Origin push engine for QS tile slots
+82eae0e0c48f SystemUI: Swipe lock screen shortcuts up to use them
+537555d72385 SystemUI: Add calculator, timer, recorder and note shortcuts
+d0f1591a38a7 SystemUI: Place QS tiles on free cells in the customizer
+443d322b1bca SystemUI: Lay QS tiles out by their saved slots
+b7a1481f42e1 SystemUI: Save a grid slot per QS tile in the tweaks
+05d6bdc5b8e9 SystemUI: Describe QS module tiles in one registry
+943ca2262cdd SystemUI: Add an info line under the clock faces
+60f8b8dba6f5 SystemUI: Add a hue color mode to the clock faces
+53bf7dacbb24 SystemUI: Give clock faces a font weight option
+85048090c72e SystemUI: Open QS from the right half of the status bar
+b49f26cd18c0 SystemUI: Lift, drop and resize QS tiles the Origin way
+51e6b7c05c49 SystemUI: Swell QS tiles under a finger with Origin motion
+ebd68cac51e6 SystemUI: Add the Origin QS motion
+7b4fb8e9e853 SystemUI: Add a duration and bounce spring for QS motion
+5d6d5ec5e332 SystemUI: Hide the USB island when a car takes the port
+f08592e76db9 core: trickystore: Align KeyInfo origin/level and StrongBox feature with TEE keybox
+3bae67e4f237 SettingsProvider: Spoof developer status in bulk queries and hide target list
+5eb6999ab169 core: trickystore: Fulfill StrongBox attestation for non-Google apps with TEE keybox
+70fff444ee0c SystemUI: Keep Tilt's next QS page out of sight at rest
+c76e6fbc721c SystemUI: Drop the AMBIENT_INDICATION normal change; 9e28f3b's Pixel grant already stops the ASI screen-off crash, Qualcomm phones keep signature|privileged
+6a9ce6c85756 hwui: Let a layer bound its damage behind debug.hwui.clip_layer_damage
+c04c05567780 SystemUI: Settle in place when a lock screen pull ends on the locked shade
+ec5df47ba86c SystemUI: Let the preferred network tile leave a 2G or 3G mode
+279e04905e8b SystemUI: Keep 2G and 3G under the preferred network tile's 4G and 5G
+44d97ef5ac0e SystemUI: qs: PreferredNetworkTile: drop 2G and 3G
+074589f113c1 hwui: Stop re-serializing an oversized Vulkan pipeline cache every frame
+d0b8a6eb261b SystemUI: AMBIENT_INDICATION normal again so Play-updated ASI keeps it; signature|privileged crash-looped ASI on SCREEN_OFF
+c8140a1ac99c core: trickystore: Keep spoofed first_api_level attest version in DroidGuard on non-Pixels
+38dcb7cef3fa SystemUI: Let the preferred network tile fall back to older networks
+4d7f8efefaec SystemUI: Refactor PreferredNetworkTile
+be1ce3aeae04 PreferredNetworkTile: Disable tile on Wi-Fi tablets
+e6992b50ee27 PreferredNetworkTile: Add non-5G device network mode handling
+bdae360c847d SystemUI: Introduce preferred network tile
+54d1db60df88 SystemUI: Tint Pulse's ripple through the tile layer
+b54b7bf78bb0 SystemUI: Hold QS motion still when the locked shade appears
+18e8d0f46d63 core: trickystore: Fix StrongBox keybox mismatch and KeyMint 5 attestation on Pixels
+3fb45defba23 SystemUI: Let QS motion springs rest sooner
+d7abe4a56222 SystemUI: QS motions in split shade
+4597a5da26fc SystemUI: Stretch the Elastic panel past its end
+7e7b1e1d37da SystemUI: Pause QS motions in Battery Saver and without animations
+98b36c606472 SystemUI: Stack QS tiles and pages as designed
+965458690be0 SystemUI: Draw moving QS tiles and pages from a layer
+f1219215cca0 SystemUI: Keep QS motion with the shade on the lock screen and quick pulldown
+9a878671889c Spoof: Keep mainline Pixel PIF and TrickyStore patch aligned natively
+407c4c3b75cb SystemUI: QS touch feels
+80f4ced24ba6 SystemUI: QS page turns
+14b0a5e6f8b7 SystemUI: QS motions
+f358c5bb6aa7 SystemUI: Record where a shade drag begins
+1f5834007788 SystemUI: Add the QS motion engine
+c69758d9bf1a SystemUI: Keep keyguard carrier text's extra top padding
+83a5c65db503 SystemUI: Fixup applying statusbar extra padding
+0ec6f4c38e7f SystemUI: Align keyguard carrier text with status bar
+e2be085c07b8 SystemUI: Allow tuning extra padding for statusbar layout [1/2]
+b721e2160531 SystemUI: Keep RR Island's glass out of its own way
+cd8bc783cb3e SystemUI: Fold all of RR Island, and let TalkBack open it
+c3294883983d SystemUI: Swipe RR Island up to minimize it
+00ec3dd504ed SystemUI: Put RR Island on Liquid Glass
+da42026d122d core: GlassSettings: Add RR Island's place and a readable look
+3d3e7c25a0b5 SystemUI: Keep RR Island's chip slot while the chips show nothing
+a619e8094ccf SystemUI: Keep RR Island's spare slot for chips, and digits of any script
+1760a4ce3ef0 SystemUI: Count network traffic and spare room in RR Island's keeps
+2eeef22366c5 SystemUI: Measure the RR Island's room as the bar would lay out unpadded
+3cd84117d7e3 SystemUI: Make room for RR Island in a full status bar
+f63caae99fd5 core: trickystore: Support PURPOSE_ATTEST_KEY chains on software keys
+662e5cfa23b7 SystemUI: Act on the RR Island item that was pressed
+c150b1741fa2 SystemUI: Keep a tucked ringing call hidden until it's answered
+91fd8748f815 SystemUI: Bring RR Island's tucked items back after 30 s
+40068d7aafde SystemUI: Give RR Island's bubble the pill's gestures
+36a525a2e64e SystemUI: Open RR Island's card on a tap and its app on a hold
+d58f583a6007 overlays: Add a wide hole cutout simulation
+01c027946a0f SystemUI: Keep RR Island's preview clock and battery off a corner hole
+0084c8500406 SystemUI: Mirror RR Island's tap slop for right-hand holes
+d49155cb2d7b SystemUI: Let RR Island span the status bar's cutout insets
+2ee5ab8744e1 SystemUI: Add a USB access tile to QS
+5f4d550049a6 core: trickystore: Rewrite the keybox signature on the original bytes
+629cd9bd3613 overlays: Add left and right corner hole cutout simulations
+0ded87f24ce5 SystemUI: Show the phone's own camera hole in RR Island's preview
+5066367f612b SystemUI: Cover wide camera holes with RR Island
+721dcc1f6298 SystemUI: Mirror RR Island's Ghost dot for right-hand holes
+8c188d9934a8 SystemUI: Rebuild RR Island's sizes when the density changes
+bff6e9c02ce9 core: trickystore: Encode the low-S keybox signature as strict DER
+7f7f12f15158 GlassSettings: Add the launcher's folder cards
+ac8af71342f3 SystemUI: Give RR Island's views library the Kotlin stdlib
+a59be1650d33 SystemUI: Don't strand a call whose heads-up RR Island holds
+a9fc0f03f835 SystemUI: Hide the call heads-up under RR Island's ringing card
+f3f87bedaf3e SystemUI: Land RR Island's pill with a bulge or a squash
+04d71403a62e SystemUI: Match RR Island's rims and colours to the States board
+68db234dd706 SystemUI: Let RR Island stand in for the call chip and slider dialog
+a4bfbc8ed3b7 SystemUI: Push the clock past RR Island's corner pill
+024f432cccd0 SystemUI: Stop RR Island's runaway frames and shader leak
+4a44ec69c3f2 SystemUI: Open RR Island's ringing card without taking focus
+4d7febedae39 SystemUI: Tell the notification manager about RR Island's taps
+ece8308ed014 SystemUI: Hold back only heads-ups RR Island can show
+502335743bca SystemUI: Keep RR Island to the current user and their profiles
+b2ee6fcb01d0 SystemUI: Open RR Island's call card when a call rings
+3fbd49a5c56e SystemUI: Add RR Island's cards
+7e7204e26e8c core: trickystore: Replace the keybox signature in place
+5012e876c816 SystemUI: Show RR Island in the status bar
+f1b3b7c0d8c1 SystemUI: Add RR Island's card window
+0eaecdb7e3d3 SystemUI: Add RR Island's shared renderer
+709677275dcc core: trickystore: Publish the AVB public key for apps
+d3964e8217fd core: trickystore: Choose the ECDSA curve from the signature
+11c081c9d9bd SystemUI: Show conversations in RR Island instead of a heads-up
+5facef168d11 SystemUI: Add RR Island's data layer
+9f3a6a4032cf SystemUI: Feed RR Island from the Now Bar
+b3ef5bfbcd36 core: trickystore: Read the real vbmeta measurement on infiniti
+b3d2f74cbd78 core: trickystore: Keep the signed certificate bytes when fixing S
+afb7c16d8bbc SystemUI: Set an upright QQS slider pill where it's tapped
+45a5a29b9e45 SystemUI: Drop burn-in layer views that left the lock screen
+6dfe6f45d3cc core: trickystore: Accept keybox signatures BoringSSL rejects
+5d0cded69db3 core: trickystore: Prefer a real TEE boot measurement
+c4d4803e041b core: trickystore: Align the re-signed attestation identity with the process
+7237def6140a androidfw: Let app packages shadow the reserved LineageSDK package ID
+1096a7464b39 DisplayWhiteBalance: Let a device drop out-of-range color sensor readings
+c2ad3a403807 SystemUI: Let RR wallpapers follow the accent color
+cfa578d7eb9c SettingsProvider: Hide developer status from selected apps
+9c25e5322fda core: trickystore: Scope attestation ID overrides to DroidGuard
+b904811371a6 SystemUI: Rest the Pulse clock while it can't be seen
+bfb70d90ee30 SystemUI: Drop the clock chip's white text when the chip goes
+32e8f12b9667 core: trickystore: Sync boot state after spoof init and harden boot key
+39869c47c1f3 core: trickystore: Further harden boot key/hash
+5a1061117edd base: Generate a certificate when attestation keys are missing
+ae2f805a7b8a core: trickystore: Prefer vendor patch prop
+107dd19d95f5 core: trickystore: Derive attestation version from the spoofed first API level
+e0b4c473b072 SystemUI: Drop the exclamation mark while mobile data is off
+f18130717762 Spoof: Align a real Pixel's DroidGuard identity with its own fingerprint
+771fa46cc252 SystemUI: Grant ambient indication to ASI on a real Pixel only
+98855d929263 SystemUI: Let Android System Intelligence hold ambient indication
+3ae3896459fe SystemUI: Now Bar: Leave media sessions alone while music is off
+b111fd6ed4fa SystemUI: Now Bar: Do no work for items that are switched off
+62bb327c298f SystemUI: Read the charging ring's decimal level off the main thread
+b9fb7428274a SystemUI: Remove the Moto and Nothing charging window even after a theme change
+64a10983246b SystemUI: ChargingEffects: Don't fade out a view that is already hidden
+28579b8b4221 SystemUI: ChargingEffects: Load the image flow pictures only when they are used
+2e16595e25ae core: res: Pin private resources Pixel Launcher inlines
+f3c1c751d243 FontController: Make the per-typeface override check cheap
+624b43caee08 Pixel props: Leave a real Pixel 8 or newer unspoofed
+0ba8546f3316 Keybox: Extract a keybox from a capture
+e0eb2daaa0a8 [BUGFIX] fix ignore secure window flags
+136fbd6a69e7 Cover more cases when ignoring secure window flags
+2e5951ee50cd base: Add support for window ignore secure [1/2]
+ee62edd13b90 SystemUI: Let each SIM keep its own status bar icon
+bc32cac84d84 SystemUI: Mark full time in the Now Bar
+5195a3cfd56e SystemUI: Open the Now Bar's charging item as a battery card
+18f11720849a SystemUI: Show Do Not Disturb and modes in the Now Bar
+f26fc11868c5 SystemUI: Run a light around the Now Bar while an assistant works
+43ad7c94ac8c SystemUI: Read One UI's live notifications in the Now Bar
+64bdb55be6e0 SystemUI: Judge the charging animation speed by watts
+9e8735609522 SystemUI: Share RR's charging views with Settings
+c2a7f07a4aee SystemUI: Tie the charging animation speed to the phone's watts
+695636b240d2 core: Let devices set their charging watts
+3df715a22a78 SystemUI: Override the string settings in the system settings repository
+ca4fc051e473 SystemUI: Choose the plug-in charging animation
+a8af478dd14c SystemUI: Draw charging animations in other makers' styles
+4cc785db5a35 SystemUI: Add RR's own charging animations
+568bece84d8f [ax_themestore] Optimize custom themestore animations and lifecycle
+7db0717d7a8f SystemUI: fix charging ripple crash on window overlay teardown
+1c475bccfb73 SystemUI: Fixing circle charge animation
+a8ba057b577f SystemUI: Add charging anim & battery themes support
+09a7d40d3f6b SystemUI: Add selectable charging animations
+1a23957617be SystemUI: Drive charging effects from RR's keyguard state
+fea79894346c SystemUI: ChargingEffects: Fix charging animation flashing briefly after unlock
+79c9864c3cfa SystemUI: ChargingEffect: Introduce new image flow effect [1/2]
+3370361b68af SystemUI: charging: fix animation origin cached at (0,0)
+7601918c1bdb SystemUI: Update changes effect default values [1/2]
+ce9b0be8e3c8 SystemUI: Introduce charging effects [1/2]
+df81fbe10a9c SystemUI: Keep the wallpaper pickers building with the settings repository
+af606c16143a SystemUI: Read Google's game records for the score card
+9e318d24cf1d core: Let platform apps hold READ_GLOBAL_APP_SEARCH_DATA
+e0fcd99746d9 SystemUI: Show live games in the status bar chip and the shade
+0ad61c688b7d SystemUI: Let the Now Bar's goal play after a swipe
+f55c0fe58c49 SystemUI: Take over the Now Bar when a team scores
+6ab3aa76f0bb SystemUI: Skip the card's buttons when reading Now Bar teams
+d11b940c7c05 SystemUI: smartspace: Open google weather on tapping smartspace
+236166762248 SystemUIGoogle: smartspace: port Lunia fixes for decompile regressions
+fa0a80899b06 SystemUIGoogle: smartspace: honour setHiddenByPolicy on BcSmartspaceView
+41bb453fd06e SystemUIGoogle: Fix smartspace pager indicator and long press
+982e4a99a4de SystemUIGoogle: Bind lockscreen target filter
+267b8791eb74 Smartspace: Drop the config plugin's switches again
+8a345155088b SystemUI: update smartspace from Pixel 11
+1a20418083df SystemUI: Update smartspace to CP2A.260605.016
+bd051ec0bbd1 Keyguard: 8dp clock-to-date gap, matched in the wallpaper picker preview
+8b642b4c94f0 SystemUI: Fade the keyguard slice view through clock size changes
+bc1c366f16d4 Keyguard: hide the weather-clock at-a-glance while notifications are present
+f35861d30970 spoof: Honor empty PixelProps targets
+a92a46334c1a core: trickystore: Do not keep vbmeta digest empty
+25b81bba0a3e SystemUI: Let the Now Bar sit above the fingerprint sensor
+a9e35faf5c30 GlassSettings: Let Tint change Android's own glass color
+0165345c32c8 UdfpsHelper: Ignore brightness events once the dim layer is gone
+cdc7cab316d3 GlassSettings: Add the launcher's folders
+b722b08775e3 SystemUI: Pop the QS brightness tile out while it is dragged
+a73e8db9ea36 SystemUI: Keep the QS slider fill under the finger
+48b29d25b462 display: Drop fusion hard-zero lux at any ambient level
+69ff3812aef4 SystemUI: Use the translated name for the QS Sliders tab
+4e6b879c1c31 SystemUI: Keep the QS volume tile state still while the level moves
+e0bc8122e981 SystemUI: Show the safe headphone volume warning from the QS volume tile
+4ff90116c143 SystemUI: Apply a picked look to the tall QS volume tile
+d65a0bfed832 SystemUI: Step the QS brightness tile by 5% for accessibility
+d158984d1cb3 SystemUI: Show the brightness policy dialog once per drag
+0ffc9ed9ec7a SystemUI: Follow the output device in the QS volume tile
+6f368bdf9e86 SystemUI: Animate the QS slider levels without recomposing the tiles
+b7adefb049ec SystemUI: Mute from the QS slider icon, set the level from the bar
+0fa5567056d9 SystemUI: Pull the shade over the QQS slider pills
+c18724f84ff2 SystemUI: Hide the bars the QS slider tiles replace
+f5f36b98479d SystemUI: Leave existing QS tiles alone on a dirty flash
+9a92e683c90e SystemUI: Start the split QS tile list with the player and sliders
+6a04b30c0185 SystemUI: Keep the QS slider tile sizes picked by dragging
+00bc57093b8d SystemUI: Paint the QS slider tiles in each theme's colors
+696a3532b1a9 SystemUI: Drop the lines from the QS slider tiles
+5f427e4d4864 SystemUI: Start QS with the player and slider tiles side by side
+4c3fcb81f021 SystemUI: Pick the QS slider layout and look from edit mode
+127446e13e9e SystemUI: Give the QS sliders the theme's look, Liquid and a percent option
+5ee19c62f6fd SystemUI: Add a Sound mode tile to QS
+a8852411e4de SystemUI: Add a Brightness tile to QS
+58bab729997b display: Drop a whole run of fusion hard-zero lux again
+7196b94ff417 SystemUI: Apply the At a Glance switch without a restart
+19f3e45e97bd GamePropsSpoof: Fix static final Build field writes
+90a774a26781 core: trickystore: Resolve current user with system identity
+feaf085435c7 spoof: Only let attested apps read the TrickyStore keybox
+c3ddfb8970e5 telephony: Relax default 5G NR SA SS-RSRP signal strength thresholds
+6a0dbf84b2b7 CarrierConfigManager: Enable inflate signal strength by default
+3103df83fa92 pm: Don't hide a package from its own app id
+5215eeb4294d base: Fix SIM2 ringtone resolving to SIM1 ringtone
+86b1b7e46c28 RingtoneManager: Honor the SIM slot ringtone for incoming calls
+895715a49247 RingtoneManager: Set an default ringtone for the SIM 2
+1b11e807dff4 base: Add readable annotation for Ringtone2
+98f2340e4cb3 base: Phone ringtone setting for Multi SIM device [1/3]
+77dfa3eaf2c1 FontController: Keep the imported font across configuration changes
+65e6108b3b9f SystemUI: Let only platform-signed apps use the AxPlatform service
+6c770039dca0 SystemUI: Fix string in AxPlatformFeatureMapper
+e53acbe9e2cc SystemUI: Fix UI freeze on Bluetooth state changes
+45539c61595f SystemUI: Adapt platform hooks for dynamic bar usage only
+b698c28fb8ab SystemUI: Adding platform hooks
+712704d9d1f9 services: Add toggle for gamespace auto detect apps
+004102fa6824 services: treat gamespace apps as games
+aaa44e0f8480 core: adding support for game space
+319b9674a620 QS: Drop the wide player's skip buttons when it is two columns
+3057f5a8651f SystemUI: Pause the lock screen text rotation while it is hidden
+e7aa6469c5b2 QS: Keep a tile drag alive across pages in the customizer
+3217544c6ec5 QS: Don't follow a slow release the finger was pushing back
+0e5491489fcf QS: Hold Compose's claim on a drag until it has a direction
+6c34b008e2bb QS: Squish tall tiles in step with the rows beside them
+20f247a9a372 QS: Bounce a tile against the tile beside it only
+d9a45b7171f9 QS: Pack the collapsed panel as QS does, then cut at its last row
+7e23ba06e425 QS: Let a slow release follow the drag
+1246294984f5 QS: Don't lose a panel drag to the scrollers inside QS
+498ad3b46875 QS: Keep tiles in place between the collapsed and expanded panel
+b2bd9fc85206 base: Keep glass over apps smoky over light content in the dark theme
+ca048f9c02a7 SystemUI: Keep an expanded notification group's Catalyxx glass
+1d41334af4bf SystemUI: Glass morph: Keep drawing while the content is faded out
+6c02a34e46da SystemUI: Show network traffic in the shade header
+ffde9d11bc6c SystemUI: Keep the stacked clock's date out of the shade header
+e53888881003 display: Let a run of fusion hard-zero lux through, off by default
+d2ecd670fb85 View: Keep VRR off only on Qualcomm SoCs
+2a502f0b9964 View: Disable VRR feature to meet power expectations.
+d031e5c32425 SystemUI: Tick the neon ring's spark and pulse off the frame clock
+a09626622b35 SystemUI: Stop edge light's rainbow and effect when the pulse ends
+cb7aff41cec6 SystemUI: Stop the face unlock scan when it's cancelled
+c2d40ea2d131 TrickyStore: Check keybox revocation once a day in system_server only
+c264193b7131 services: Batch spoof GMS restarts and refresh on an idle job
+c925efa65faa SystemUI: Watch lock screen weather settings instead of polling them
+ee04163b5905 SystemUI: Shift AOD burn-in once a minute on the doze tick
+37485cadcc65 SystemUI: Show Now Bar scores' Smartspace surface only with the lock screen
+c131729b299c SystemUI: Draw the Now Bar wave at 30 fps
+0f5161dc5977 base: Keep the glass light still between tilts
+0d755523599a SoftwareMusicHal: Listen every 2 minutes and only with the screen on
+0cb58c53d749 SystemUI: Fade any glass sliver of a clipped notification
+055d91ecae1e SystemUI: Single tone panel with glass on notifications
+f0cb648e60b2 SystemUI: Catalyxx single tone panel
+39c012e943f2 QS: Draw a lone tile page without the pager
+a8846e228eb1 SystemUI: Show carrier 5G UC/UW icons for T-Mobile/Verizon/Spectrum
+9d0986b7dcf6 services: Only let the system set the three-finger swipe state
+3d6d949fe376 services: Clean up unused settings for three finger swipe
+c9bd06f40c81 services: Switch to binder IPC for three finger swipe
+7620c933ac60 Add three fingers swipe actions [2/3]
+8629606292fa libs: Bumping hwui shader cache for fewer fling stalls
+45bb59cd8b98 SystemUI: Decode the UDFPS animation off the main thread
+9168dbd26d9d SystemUI: Draw the Glass clock as glass in Remixer's face picker
+6087cd2c709a base: Keep the Glass clock readable over dark wallpapers
+1b9ed9ed8006 SystemUI: Give Quick Settings glass RR's sheen in the RR style
+0b47a1008ea5 SystemUI: Step the neon ring's spark at 30 frames a second
+8f0ba4dc514e base: Send the glass light less often
+b44556a6563b base: Spread glass blur evenly over its slider
+e28407724e5a base: Add RR's lens edge as a second Liquid Glass style
+4828401a5f31 SystemUI: Bind a custom tile as soon as it is tapped
+3902b566b1fe base: Let Settings read the wallpaper
+69a7a7cbfc8f SystemUI: Draw the Glass clock in Remixer's face picker
+9a37e7f55702 SystemUI: Remove the last of RR's old Liquid Glass gates
+1ea4382146df SystemUI: Blur behind dialogs only while they are flat glass
+5f1d49996e77 SystemUI: Put the Now Bar and the USB island on Catalyxx's glass
+313e5658b654 SystemUI: Draw Quick Settings glass from the new Liquid Glass settings
+4e00eca6887b SystemUI: Keep glass on the volume panel that lies across the top
+8238b4ba4ef5 base: Run Catalyxx's glass from RR's Liquid Glass settings
+46ec41d365f9 SystemUI: No glass flash when a notification opens its app
+bef2a9ba1873 SystemUI: Catalyxx glass on notifications in the open shade too
+a39363931470 GlassClockView: Round the digits' outline with their bevel
+7645b323b9fa GlassSettings: frosted volume dialog, nav bar glass starts off
+91a536be9e30 core: Start Catalyxx glass off for the launcher dock
+847abbb5277e SystemUI: Catalyxx glass: melt morphing panels into where they came from
+8d41a7b535c1 core: Let Catalyxx glass melt together
+55ac781e3cfc SystemUI: Catalyxx glass: notification glass follows its appear clip
+00f703d3f634 SystemUI: Catalyxx glass: heads-up matrix under the row's own offset
+13a5c2bf9732 SystemUI: Catalyxx glass: heads-up drop from the display's cutout
+e575462d83a6 SystemUI: Catalyxx glass: heads-up drip follows the notification
+dc7a1dd789ab SystemUI: Reflow the morph engine's description
+2e96ccba87b2 SystemUI: Let the heads-up drop drip down before it spreads
+a31ca1a26678 SystemUI: Drip heads-up notifications out of the camera hole
+9a891e5b0381 core: Add the heads-up morph setting
+9b1286301341 SystemUI: Animate Smooth notification morphs again
+d703663283d2 SystemUI: Open and close notifications in glass's morph style
+0d27975028ec core: Add the notifications' morph setting
+0d7f6dd63b40 animation: Show both windows' frames together as a tile moves to its pop-up
+42004c4a4597 animation: Show a growing pop-up's glass once its tile has moved
+812665d8edb9 animation: Grow tile pop-ups on Catalyxx glass
+1d5c562debba core: Add the tile pop-ups' morph setting
+475eae8f5703 SystemUI: Start glass's morph at the key and end it there
+47202c294996 SystemUI: Grow the volume dialog and power menu out of their keys
+bfd8e8077523 core: Add the glass morph settings
+d0d46e046265 GlassSettings: Add Catalyxx Launcher's dock, folders and app drawer
+8c5bf544ab34 BackgroundBlurDrawable: Send a window's first blur when it's shown mid-frame
+7ea0e5ca7660 GlassSettings: Add the navigation bar's glass
+ab9a2f4d60b0 BackgroundBlurDrawable: Let Catalyxx glass keep a fixed light
+95d642d8e1ae GlassClockView: Ask who the current user is only on the lock screen
+e16e91bcfdb9 GlassClockView: Read the lock screen's wallpaper off the screen
+4c70049cdfb2 SystemUI: Add the Glass clock face
+e6a42df07aea core: Add the Glass clock face's view and settings
+c0f0898a8465 SystemUI: Find the slider knob's middle as a point
+36e168c91352 SystemUI: Keep the slider lens on the knob, and let the ringer lens stretch
+5b4008b4d63e SystemUI: Put the volume dialog's chosen ringer mode in a glass lens
+239efb15cb4a SystemUI: Turn slider knobs into a glass lens while they're dragged
+ddf0539cf293 core: Add the glass selector, selector magnify and stretch settings
+dea80573eae0 SystemUI: Keep the lock screen player's glass with it while it squishes
+54e0ec4d1c02 SystemUI: Squish glass under a finger, buzz on taps, fade the scroll edge
+2de30202d8fc core: Add the glass squish, tap buzz and scroll edge fade settings
+c2c07f19212f SystemUI: Make the music player's sparkle light its glass, not dim it
+a61d0ec661e3 SystemUI: Keep the music player's effects from filling its glass black
+69ae27a7d771 SystemUI: Give the music player Catalyxx glass
+b46e61e69580 core: Add how the music player looks with Catalyxx glass
+3233a36de900 SystemUI: Redraw notification glass when it comes back, and let it go
+ac721035df7b SystemUI: Make notifications over the lock screen and apps Catalyxx glass
+b84c86c1af8e SystemUI: Light glass tiles up under a finger behind their icon and label
+9025f7cafdae core: Frost Catalyxx glass on notifications, which carry text
+be52031639a9 SystemUI: Give Quick Settings tiles and notifications Catalyxx glass rims
+b605b2f7830d core: Light glass that apps draw themselves, and add notification and touch glow settings
+8d09e688e866 core: Move Catalyxx glass's light as the phone tilts
+74ecfc83b37a SystemUI: Give bottom sheets and the power menu Catalyxx glass's rim
+76bf7494b5f9 core: Frost Catalyxx glass that carries text
+22a7dc5d643b SystemUI: Let Catalyxx glass draw its own color where it has a rim
+a3427c75abe1 core: Let Catalyxx glass bring its own color, smoky over light content
+c5e3e2fdddf9 core: Keep a blur drawable's outline while it's hidden
+534802148b0e SystemUI: Give the lock screen buttons Catalyxx glass's curved rim
+06066dde55ee core: Let GlassSettings make a glass look from setting values
+1289cbe2dc56 SystemUI: Give the volume dialog Catalyxx glass's curved rim
+ada466607999 core: Let blur drawables draw Catalyxx glass with a curved rim
+0820aa889360 SystemUI: Fade the fingerprint button's blur with the button
+1b3451730eab SystemUI: Tint Catalyxx glass with its color
+15cd767ef9e9 core: Add a color and tint to Catalyxx glass
+b6e61098faa8 SystemUI: Blur the lock screen buttons with Catalyxx glass
+d87e11a4c580 SystemUI: Blur the power menu, dialogs and volume dialog with glass
+794f114644db SystemUI: Scale the shade's blur with Catalyxx glass
+ff111f3d89b6 services: Let Catalyxx glass keep blur on in Battery Saver
+fb049443c9bc core: Add Catalyxx glass settings
+6818b5bd45b6 base: Remove RR's Liquid Glass engine
+73cf07de431e SystemUI: Read Now Bar scores from the At a Glance card
+d82c3a73ca3a SystemUI: Drop the string form of weatherText that broke the enum
+6fe76b6ee7b4 FontController: Load the imported font for the rr-custom family
+7785ecfc776d SystemUI: Show the weather in Flatline's idle readout
+7700013ab925 SystemUI: Show the weather on the 13 clock faces that had none
+22ed396bb736 SystemUI: Let a clock face show one part of the weather
+5cf136972a97 SystemUI: Count the Now Bar call time on the always-on display
+15fedb2a433d core: trickystore: Re-issue AKI on leaf re-sign, gate GENERATE on keybox
+b39b276df787 core: trickystore: Fix spoof on binder chain probe
+c5a75568abd7 TrickyStore: Remove the superseded all-zero boot-key helper
+8b25cd93e94e core: trickystore: Optimize RSA certificate signing using CRT parameters
+604abf927e67 core: trickystore: Cache module hash and KeyMint version probes
+6f6309f7d364 core: PixelDeviceRepository: Fix stallion sdk level
+844072ce7b41 core: trickystore: Derive attestation version from spoofed first API level
+37bda0428f4f core: trickystore: Emit legacy Keymaster encoding when HAL version is unknown
+17b5369ad7f3 core: trickystore: Harden software-attestation eligibility and leaf serial
+5bab72641651 core: pif: Keep the numeric release when the fingerprint says CANARY
+18afcbb2a6f8 core: trickystore: Treat zeroed boot hash as missing
+dd56634961f8 core: trickystore: Replace zeroed boot key with generated key
+49e2ff10d54b QuickSwitch: Disable the unselected launcher under a third-party home
+86d68c717236 Haptic Remix: An edge light color per app
+0d659590f9e8 SystemUI: Round the USB island's glass
+4bdcb4a51966 SystemUI: Let a setting override the keyguard max refresh rate
+dd9e0e9fc805 SystemUI: Show a labeled pill for device key actions
+590a22d0e3a7 TrickyStore: Leave oversized attestation challenges to Keystore
+09edbd885f1e TrickyStore: Stop serving apps while switched off
+4d7f9e71ed68 Haptic Remix: Read the alarm pattern as the system
+299edd73205d QuickSwitch: Recents and its permissions follow the selected launcher
+573b36c5817d QuickSwitch: Start the service from SystemServer
+db3e97b46f25 QuickSwitch: Ask for the home role only about launcher packages
+31c91af72e86 QuickSwitch: Offer RR Launcher and Pixel Launcher only
+e9bd746d5a1d SystemUI: dt2s: ignore touches on windows drawn over the launcher
+f71179da1d42 SystemUI: dt2s: Only handle focused Pixel Launcher home and skip widget areas
+d06270f0ea2f SystemUI: fix dt2s on App Drawer Search Bar
+22af9f95ddeb SystemUI: Implement double tap to sleep for Pixel Launcher
+fca939791d3c Services: Fixup pixel launcher exception in some cases
+a080e5137ac8 Fixup! stop QuickSwitchService from overriding third party as the default launcher
+ff8aed2d2daf QuickSwitch: Restore Ortus home switching on A17.
+4acd64cf9089 services: Introduce QuickSwitch feature [1/2]
+2e303a7adfcb Now Bar: A changed Live Updates app list applies at once
+9331033ffa4a QS: Report the settled QQS height so a slow release settles the panel
+baafaf8e788a Looks: Roulette skips Looks that restart SystemUI and never spins twice in a row
+1b3f62473254 base: Translate into the remaining Android languages
+65661313226c QS: The customizer dock grows and folds smoothly
+a764e68066a1 QS: Tiles glide only around a drag; a theme change fades the panel in
+898a579f7fd2 Keyguard: Drop Lock Stage; Nightstand keeps a fixed bedside layout
+ef0595f36d16 base: Translate into European Portuguese and Traditional Chinese
+4ff117d68e02 base: Translate into French, Turkish and Simplified Chinese
+6003751e2ff5 base: Translate into Russian, Indonesian and German
+26e7f7b9e375 base: Translate into Spanish and Brazilian Portuguese
+02dcadbaa740 base: Add translations
+8e0d6a39488c Smartspace: Bring back the config plugin's switches the Google views read
+651c5c993d75 Now Bar: Tell Intelligence the scores surface is showing
+abf56668f55a Lock Stage: The glance tile places At a Glance's date and cards
+2eab78079e16 SystemUI: smartspace: Fix date/weather overlap with weather clock
+22de48401ee3 SystemUI: Update smartspace to CP1A.260305.018
+5559fe183b61 SystemUI: Disable smartspace default view
+a0a4cfa94a5d SystemUI: Implement the newly reverse-engineered smartspace
+853b494f89dc Keyguard: Drop the fingerprint icon's glass blur once the keyguard goes
+de07a4fbc047 Status bar: Slow the Flatline chip to half the clock's pace
+88f18c8642da QS: The pencil opens the customizer on the panel
+990d1a066bb4 QS: A look per tile
+72aebd3c3571 Status bar: The Flatline beside the time, inside the clock chip
+6b38ca1ddf17 Lock Stage: Up to three pages, swiped sideways on the lock screen
+e62877bc4fca Lock Stage: Rebuild the section when the layout changes
+6fd642bfb47c Nightstand: A dim bedside stage on the always-on display while charging at night
+57bd09e48d7b Looks: A quick settings tile and a roulette that picks a Look at unlock
+3c63d0fb7ce0 Edge light: A message sender's own color from Haptic Remix
+b1820142307c Haptic Remix: Match a message's sender before its app
+e2040865a6f0 Now Bar: Show connected earbuds and watches with their battery
+c80f39aeed68 SystemUI: Private DNS tile cycles off, automatic and the provider
+f2676fca0925 SystemUI: Add the Flatline Vitals and Signature faces
+81b565b0dba5 base: Add private DNS QS tile
+bafc22efa598 SystemUI: Take live scores from At a Glance only, and log what it sends
+47feaf34005b SystemUI: Lay the lock screen out from the Lock Stage
+669c9b5df3db SystemUI: Add the Flatline clock face
+1c1604ae91d0 Haptic Remix: Play the user's patterns for apps, alarms, plugging in and unlocks
+d10da945d377 SystemUI: Ask Remixer for a Mode's Look when the Mode turns on
+d32b15f61fdb SystemUI: Draw Live Updates in the Now Bar with their segments, short text and a pin
+04194f49b38c GlassTilt: Sample the accelerometer at 20 Hz in 100 ms batches
+0dc1bbdeea93 SoftwareMusicHal: Poll slower with the screen off and not in battery saver
+91fe06a3b002 SystemUI: Tick the custom clock faces on the second and the minute
+8e7cd55f982c BatteryService: Read the Oplus fast charge type once, only on Oplus
+67e3dbcf7d52 BoostFramework: Renew the interaction hint once half of it is left
+3d491d043e33 SystemUI: Build the QS glow paints once
+28102af965eb SystemUI: Don't arm the Now Bar hold menu from a button press
+1d5d4c124ee4 SystemUI: Time out a quick launch fan that never gets its UP
+e21e9c97d0c4 SystemUI: Blur the spin recents backdrop off the main thread
+d2bf639a96e6 SystemUI: Tell the clock feeder the same cover from a new one
+30cb7cbc583b SystemUI: Keep the Now Bar's album art and colors across state changes
+487d1388f8ca SystemUI: Fetch Now Bar session metadata once
+223cb75a114a SystemUI: Don't index the Now Bar list after its swipe animation
+fdb249b0f4c9 SystemUI: Keep the charge history under the settings cap
+09e577f19013 spoof: Keep mainline Pixels on their own identity
+ed7290a49004 TrickyStore: Don't attest the all-zero boot key of an unlocked TEE
+48251fe89c00 core: trickystore: Align attestation version with KeyMint HAL
+26d4197d0101 core: trickystore: Add MODULE_HASH support for KeyMint v4+ attestation
+78549dac40b9 trickystore: Add a list of packages that don't need targeting
+8e5ef011627d spoof: Don't auto-target new apps while TrickyStore is off
+98b319624775 trickystore: Keep the loaded keyboxes when none is usable
+41656d9861e9 trickystore: Expose keybox and patch level validators
+2bed70aa1250 trickystore: Harden keybox parsing
+865190688abd trickystore: Fix patch level template and date handling
+1328fe8873cf core: spoof: Port TrickyStore, PIF and canary fetch fixes
+c282c09eac50 SystemUI: Make the QS Volume tile a customizable slider
+ce3357b45484 SystemUI: Fade the Now Bar's glass with the lock screen
+3e9a73260967 FaceSense: Use this tree's BiometricScheduler constructor
+33e97ad4ec46 Face: Do not throw exception if client does not support invalidation
+91b5328f18b0 FaceSense: Support private space enrollment [1/2]
+b46d277bcc0f core: exempt ParanoidSense from Privacy Indicator
+c978b0b0fd18 services: Force load FaceSense providers
+a2682aa4bf8a FaceSense: Vibrate on successful authentication
+593b250312c1 FaceService: Conditionally add ParanoidSense
+6be3046bbcf3 FaceSense: Pass the handler to BiometricLogger
+28b31f858d59 base: Initial SenseProvider for FaceSense service
+2779821e2817 SystemUI: Add a Volume tile to QS
+800e08d3985b SystemUI: Take paused songs out of the status bar chip and let them swipe away
+92f392d8931c SystemUI: Make the Now Bar customizable
+c90a716aebe3 SoftwareMusicHal: Don't listen while the phone is playing
+432c2830d126 SystemUI: Drop the shadow behind the Now Bar
+a6973b6ec86a SystemUI: Fix the QS Media tile crash when opening the app
+b05b756d0dcb PackageManager: Parse packages again after a flash
+2fd8b44dc3d6 SystemUI: Use the real monospace font in QS
+ec7659d346b6 SystemUI: Keep icons visible with the QS Icon only fill
+dc4b99b1286a SystemUI: Show the real QS panel while customizing
+4b398b259532 SystemUI: Save the QS slider place with the theme's changes
+597af81cad8c SystemUI: Remove the Mono QS theme
+a6091c14f902 SystemUI: Customize QS from edit mode
+33fbc9213e9c SystemUI: Make QS themes customizable
+c1f2d53715c4 SystemUI: Name the Media tile in QS edit mode
+7233f057586d SystemUI: Hide the QS media card while the Media tile is in QS
+4f339698354f SystemUI: Add a Media tile to QS
+acd70341c027 SystemUI: Declare the ambient indication permission
+325281fa2732 SystemUI: Now Playing album art
+5189f5e06d63 SystemUI: Now Playing on the keyguard
+01b84093acf9 Power: Send perfd hints from their own thread
+d07b4cfc9e91 SystemUI: Liquid Glass on the QS slider and media, QS media style
+3df37804a40d Power: Forward interaction and launch boosts to perfd
+a59b924feff3 SystemUI: Fade the shade blur with the dialog
+b97e3eb4c7ac ImageReader: Give Oplus Live Photo a consumer with the OOS vtable
+3774f5341cfa ImageReader: Hand Oplus Live Photo the BufferItemConsumer again
+5c15004f0083 ImageReader: Hand Oplus Live Photo the IGraphicBufferConsumer
+04a3fb0eb386 base: Allow configuring haptics for wake gestures [1/2]
+989dcc06ce88 base: Allow showing Ambient instead of fully waking [1/2]
+661fbcbe08f3 SystemUI: Stop the Now Bar chip crashing on tap
+316c3a0a899a services: Suppress double upgrade notification for cloned profile
+ea752f88c7ae core: hide clone targets from regular Open with
+e73cf6c72156 SettingsLib: Make all user apps cloneable [1/2]
+7795072ae6f1 core: appcloning: Enable app cloning building blocks by default
+efd04396cf0d spoof: Update keybox repo URL
+88041a2877ae custom_rom_hide: Hide RR's com.resurrection packages from apps
+4fe2d45d5ab5 custom_rom_hide: Hide ROM packages on core UIDs from unprivileged apps
+8b055f1f2de3 custom_rom_hide: Adding apps filter hooks
+6028f5049c4b core: trickystore: Fix certificate post-processing warning
+fe547aadf447 base: ApplicationPackageManager: don't hide Pixel features from Photos on Tensor devices
+14204635c040 TrickyStore: Sign EC keyboxes with the low-level BC signer
+74295b7766dc TrickyStore: Sign EC keyboxes with the default provider
+188dc1b277ca SystemUI: Serve Now Playing in software
+31553e0a97d8 SystemUI: Leave a Now Bar call off the lock screen
+bc6836f06073 zygote: Don't block app starts on a dead native zygote
+e037dffd390c SystemUI: Thin the neon ring so the level fits inside
+120207c60fb5 SystemUI: Declare the SuperVOOC ring overlay arrays
+ab220b9b06e8 BatteryManager: Hide the OEM charger extras with a block tag
+fa8151799cc7 SystemUI: Larger circle batteries with the level inside
+1ad27ddea35c SystemUI: Play the SuperVOOC ring on plug-in
+511a31fadff8 SystemUI: SuperVOOC charging ring
+87fa36831064 SystemUI: Time to full, live decimal SoC and PPS in the SuperVOOC ring
+781e93a57c2f SystemUI: SuperVOOC charging ring
+c8b0bdab4c5f BatteryService: Drop the unreachable 0x650A0013 SuperVOOC sid
+e0f9cae7b048 BatteryService: Map the 0x65005013 SuperVOOC sid to 100W
+9eed82641eb5 base: Publish oem_fast_chg_type and oem_charger_watts
+a28613e92fa0 base: adapt SuperVOOC lockscreen info for aston
+590e6da8c554 base: Fix and improve lockscreen charging info for VOOC/SuperVOOC devices
+40aeca875324 BatteryService: Add support for oem fast charger detection
+9c8e8cc0045b SystemUI: Remove the lock screen charging glow
+6e695dbd5b89 SystemUI: Take the QS and volume look accent from primary
+be12facb619e SystemUI: Bento, Shapes, Blueprint, Duo and Soft volume looks
+638be905b4e9 SystemUI: Neon, Bento, Shapes, Blueprint, Duo and Soft QS styles
+dd53102f369d EdgeEffect: Tap when a scroll runs into its end
+90b4a96659d0 SystemUI: Volume level in percent on every slider
+a9f1a807f8d9 SystemUI: No slice date under custom clock faces
+eee50384bfe1 SystemUI: Keep Now Bar swipes away from the widget hub
+53a32a8867f5 SystemUI: Keep power menu tiles two to a row at any density
+e60178205247 SystemUI: Drop the USB island's countdown bar
+63c6cf56d060 SystemUI: Fix the tiny fingerprint quick launch label
+610406a92a46 SystemUI: Make QS tiles follow the Liquid Glass material
+bbd94d94b280 SystemUI: Blur the horizontal volume dialog too
+60606f7175bc SystemUI: Turn the USB mode picker into an RR island
+ae25aa198e60 SystemUI: Use binder-backed UVC support checks
+0c1e2f3c320c SystemUI: adding usb prompt bottomsheet
+94cf3d50b85e SystemUI: Give the power menu panel its own glass
+a31e5403a355 SystemUI: Blur behind system dialogs with Liquid Glass
+77fe89d5830e base: Move Liquid Glass highlights with the tilt
+faa795d68f5f SystemUI: Let Liquid Glass turn blur off per surface
+3ce30bc89be3 base: Drive window blur from Liquid Glass
+2f960cb78d94 PIF: Default to the Pixel 6a canary fingerprint
+13e61aa39290 PixelDeviceRepository: Refresh the fallback prints and Pixel props targets
+3f477c75ff30 core: pif: Log early config fetch failure once without a stack
+10410ce751f9 core: pif: Fix writes to static final Build fields
+52e37b934e14 KeyPairGenerator: Ensure RSA_OAEP_MGF_DIGEST is always present for KeyMint 3+
+66b5075cfdf0 base: Drop RR's own spoof changes to test Evo's alone
+ab72f74958af SystemUI: Clear every clock face box on the always-on display
+a33ab78e904c SystemUI: Scaled clock faces stop cutting off their ends
+e55822e4e234 SystemUI: The Now Bar only takes music off the lock screen itself
+f6a6b4f79c3a SystemUI: Neon volume panel stops covering its own sliders
+eaa5dc40af2f SystemUI: Quick launch takes the touch back from the UDFPS overlay
+09c3bc05e2a6 SystemUI: Let the UDFPS overlay hand a held touch to a keeper
+9b198ae04295 SystemUI: Neon volume slider glows around its track
+c869deab3f6b SystemUI: Now Bar between the lock screen shortcuts, One UI style
+1f199731c4ed SystemUI: Live scores in the Now Bar from At a Glance or Smartspacer
+c9497cb869c7 SystemUI: Remove gesture anywhere
+c4a6942ca218 FontController: Check debug logging once through the log tag
+651a2164ace9 ActivityThread: Pick up the system font before views hear about a config change
+32298273f071 TextView: Keep code-set typefaces and font resources when the system font changes
+928fc82ceeb9 TextView: Track the last resolved system font apart from the font family
+81d33b9ba410 graphics: Fix crash in Typeface.changeFont() on non-placeholder statics
+062b5dad6319 graphics: Repoint default Typeface placeholders on runtime font change
+4c828b15d7cf FontController/Typeface: fix variable-* font override, base resolution and weight variants
+3ed632859721 Adding dynamic font feature
+0f067b93aa28 SystemUI: Remove the themed notification app icons option
+8b24846ea13e SystemUI: Show the gesture strip while Remixer sets it up
+35d6e39f8770 SystemUI: Draw single-line clock text in face previews
+ff74d0a4ea12 SystemUI: Volume panel slider looks, Classic RR across the top
+54b9cf391c3e SystemUI: Animate the charging glow
+daba8e638092 SystemUI: Quick launch watches the lock screen for the sensor touch
+35104227ff85 SystemUI: Keep the media player off the lock screen with the Now Bar
+f9df63f91a4d SystemUI: Put the Now Bar below the device entry icon
+8d56be986da5 SystemUI: Dump the Now Bar's items and view state
+ffe7efc349d6 SystemUI: Volume panel looks tint the panel instead of replacing it
+c79e1baff080 SystemUI: Big percentage battery, neon ring options and tile ring
+d944e6217548 SystemUI: allowlist ACCESS_NOTIFICATIONS privileged permission
+b849a29c8065 SystemUI: Now Bar settings item opens the Now Bar page
+fb3809f20ae0 SystemUI: Charge report curve, charger and history length
+ce28a95e0658 SystemUI: Feed the active media session to MediaSessionManager
+0075d8dc0b1b SystemUI: media: Fix NPE when there is no artwork
+2b6decac9c6d SystemUI: Add MediaSessionManager and WeakListenerManager
+733db4cfe967 SystemUI: Fix the build
+02420b1c92d6 SystemUI: Add RR volume panel looks
+62925cf289ae SystemUI: Read every recorded sample of a gesture
+e89e1d6752d3 SystemUI: Add the neon ring and slim pill battery styles
+c2586131dbba SystemUI: Add gesture anywhere
+740b3a07c10a SystemUI: Add pie controls
+1d6ab8ccd581 SystemUI: Add charge reports
+dc2244344db9 SystemUI: Add RR clock looks to the status bar clock
+7d76d65f76b2 SystemUI: Add the Now Bar
+6e1e264f949d SystemUI: Add fingerprint quick launch
+75e7843b6756 SystemUI: Add edge light moments
+59bec6de3776 SystemUI: Add the lock screen charging glow
+db43feebe992 bootanimation: Crimson glow is now the default file
+4f9f078d5cb1 SystemUI: Show screen-on time since the last full charge
+09faeda4f48c SystemUI: Show OmniJaws weather in the status bar
+d7fd903e9867 SystemUI: Add RR clock chip styles
+7d5776be9e2e fixup! sb features
+6fc64a22c9c2 SystemUI: Add customization for bold clock and period separator
+9a23e8482e6d SystemUI: Add transparent mask clock mode for gradient chip [1/2]
+3eab2365de0f SystemUI: Add support custom color for clock chip [1/2]
+db0ddc4cbe99 SystemUI: Fix static color in clock background chip styles
+018d1fad1ec5 SystemUI: Do not set white only for outline bg clock styles
+5512c6bcb698 SystemUI: Statusbar clock background chip styles [1/2]
+c25ef185a023 SystemUI: Statusbar clock background chip [1/2]
+1863f12681ec Statusbar clock customizations
+c54b6b4df7a9 bootanimation: Use RR's boot animation styles
+281ecf3ec25f BootAnimation: log selected style and stop re-evaluating a stale static path
+d36a4d665ea8 BootAnimation: Fix race condition for custom animations on encrypted devices
+c94bd135396c Add more bootanimation styles [1/3]
+78ed4b7d0b50 Bootanimation: Use property_get for retrieving bootanimation styles property
+d2904f7db536 BootAnimation: Add option for custom bootanimation
+c2b45bdc3f1b Introduce bootanimation styles [1/3]
+51b1864e2fd5 bootanimation: Disable themed animation
+1f828154671e core: Use blue area for pocket mode illustration
+add2dcf7fa21 SystemUI: Implement pocket lock check for faceunlock
+2375933ff2e6 services: Start pocket mode service only if supported
+def5b56e1c40 core: Refactor pocket mode interface code
+262a1428b69c base: Ensure pocket sensor is wakeup
+09d5ee1c0ea4 base: Allow to define custom pocket sensor value
+9dd2f0d57e6d PhoneWindowManager: Pocket Judge: Don't mess with power button to reject call
+486c3de0a1a8 pocket: Fix PocketManager crash when constructed off main thread
+64eb62f7526a base: Pocket Judge: Don't go to sleep while on call
+40cef1e49cb7 PocketJudge: Allow to register vendor proximity sensor
+482e3653494a PocketLock: Make using light sensor optional
+1d01d9a1411c SystemUI: Improve pocket mode layout
+36ac6ec31112 base: Redo Pocket mode view like OOS
+61c749959030 Fix an edge case in KeyguardUpdateMonitor pocket callback
+3792d34ac3fb PocketJudge: allow register vendor pocket sensor
+1c52b3234559 PocketLock: fix flickering on animations
+c5e5aa26d784 Pocket lock: Add config_pocketModeSupported overlay
+3f04e942e961 pocket: introduce pocket bridge
+da1fef028eed pocket: Reduce sleep timeout for pocket lock
+c8506fca3d29 pocket: Use MD2 lock drawable
+29f70613d838 Pocket lock improvements
+de6c633b26f7 pocket: Fix pocket lock view for display cutouts
+ce99aaf84889 pocket: Adjust sleep timeout for pocket lock view to 10 secs
+8b566547fad9 PocketService: Adjust light sensor rate to 400ms
+6672fcb89d98 pocket: Add hardware acceleration and properly maintain SYSTEM_UI flags
+ab1f2832229a policy: introduce pocket lock
+b743a50341d3 pocket: introduce pocket judge
+79daf0b3cf1a SystemUI: Draw clock face previews for Remixer
+d1311b51b59e SystemUI: Remove the lock screen widget leftovers from the clock style port
+b5c983b0fb42 SystemUI: Keep the small clock in step with smartspace in both directions
+086fbddf12f0 SystemUI: Rework keyguard element ordering and clock barrier handling
+3ad0d33243f2 SystemUI: Clock style custom gradient color support [1/2]
+1714a9968c52 SystemUI: Add colorOS big clock style [1/2]
+681125144302 SystemUI: Add NOS4 clock style [1/2]
+7b3414f46751 SystemUI: Add color min on neu3 clock
+2ec4d8ec3921 SystemUI: Preserve per-view alpha through wobble animation
+93984e3ee522 SystemUI: Reduce ios clock bottom margin
+37a1811e44cb SystemUI: Add weather in neu3 clock
+a54e5f2f74a1 fixup! SystemUI: Fix default lockscreen view shown when custom weather enable
+a28c7feb25d3 SystemUI: 4 new clock styles [1/2]
+26adeb6e4958 SystemUI: Improve custom clock layouts
+2490bbc9ba1a SystemUI: Allow change clock horizontal position [1/2]
+9a11836cb185 SystemUI: Fix tag corruption in clock color apply
+35a543e9d5f9 SystemUI: Increase lockscreen clock top margin limit to 200 [1/2]
+2cdf87612b1a SystemUI: ClockStyles: Remove setting center layout programmatically
+f79823f09065 SystemUI: Reset clock color when media playback stops
+41d5e3d65e73 SystemUI: Boost clock style album art color saturation
+c7276f1944ba SystemUI: Add clock style wobble charging animation [1/2]
+7c7be1a7d411 SystemUI: Fix clock container height not shrinking on scale < 100%
+588f3089cb25 SystemUI: Reduce some clocks bottom margin
+023476237771 SystemUI: Fix clock scale overflowing layout
+79af80372531 SystemUI: Add album art color override for lockscreen clock [1/2]
+f4a8d2ed7542 SystemUI: Move weather next to clock date
+c80fc88c3222 SystemUI: Fix weather text not following custom clock color
+ada7e223a85f SystemUI: Match custom clock weather text with date
+34e0166e94d5 SystemUI: Add new clock styles [1/2]
+cf71e3b465b0 SystemUI: Refactor Aod style for perf
+6cdfee7ba06e SystemUI: Refactor clock styles for perf
+7fb6472edb85 SystemUI: Fix up and improve clock styles
+4e3793bc9f98 SystemUI: Add weather in some clocks [wip]
+4625a49f6f93 SystemUI: Add more clocks
+138d20f8e262 SystemUI: Add 2 colon clocks
+c57008d7eaa7 SystemUI: Introduce new oem like clock styles
+fd22d9e917c6 SystemUI: Fix custom clock scale clipping
+39a94fef708b SystemUI: Tune some clock layout
+9155acc7413f SystemUI: Prevent the clock font from resetting after long idle
+5ec323b2f870 SystemUI: Add new OOS clock
+5de69d3406b5 SystemUI: Disable smartspace when using custom clock
+ab1daf2209c8 SystemUI: Add custom clock aod transition [1/2]
+c001fee4e312 SystemUI: Added new clocks style (1/2)
+b10346b5d3c4 SystemUI: Use small clock when setset clock style
+0f147d1ddc7f SystemUI: Keep lockscreen Smartspace enabled state current
+61d51b106291 SystemUI: Move Clock style keys to settings
+5d28e0ca57e9 SystemUI: Import stylish clock styles
+dcb30cc6cf50 SystemUI: Fix custom clock text color overriding
+4df49373e50c SystemUI: Allow change custom lockscreen clock size [1/2]
+8680e45a3e6a SystemUI: Add block and bubble to no-color exclude list
+1a564e4ed250 SystemUI: Add bubble clock
+d23f37f7f810 SystemUI: Added minimal Block clock
+ed32f86bc92d SystemUI: Enforce white color on all clocks in aod
+325982af6154 SystemUI: Restore AOD clock updates via Handler-based minute tick
+d87386bf055d SystemUI: Apply clock opacity at 70% during AOD/dozing
+e50b696052a1 SystemUI: Fix opacity handling for all clock style components
+5d4ac37db34f SystemUI: Add support custom clock color [1/2]
+3278eb0269a1 SystemUI: Allow adjust height of lockscreen clock styles [1/2]
+c3fd7a907daf SystemUI: Refactor clock and widget implementation
+b8d2a3469311 SystemUI: Adapt weather view to updated omnijaw controller
+fde9f9eae922 SystemUI: Fix default clock omnijaw view
+9e3160095cbf SystemUI: Set life clock at middle
+2f5ef1ef4d33 SystemUI: Added android 9 style lockscreen clock
+0547dcc4e4a2 SystemUI: Improve clock face color option
+059db5542c1d SystemUI: Lock Screen Clock Accent Color Option
+e0a3495b4a54 SystemUI: Simple analog clock
+f0f55d3438c0 SystemUI: Add Encode clock face
+0c9a6d230efe SystemUI: Add Android Q clock face
+1dac62c7bf1b SystemUI:: Added life clockface
+c12b66c0755b SystemUI: Add NOS3 clock style
+1702611f9891 SystemUI: Add 3 new clock face from iconify
+90176761d04c SystemUI: Add number clockface
+5398bb59ea16 SystemUI: Add ios like clock
+13497bfcc352 SystemUI: Added Label clock style
+f4810b242dbf SystemUI: Adapt lockscreen features to the latest A16 keyguard changes
+ef4c25e8e606 SystemUI: Introduce AOD styles [1/2]
+43c7372ac65b SystemUI: Introduce Clock face feature
+c0e34877bc79 SystemUI: Implement Weather views
+072d05e2bc25 SystemUI: Add grayscale tint to weather icon in AOD
+bd7800fb877c SystemUI: Allow Omnijaw weather to show on aod
+7750ac120360 SystemUI: Add pixel style lockscreen weather based OmniJaws
+fa8c902283ec LockscreenCharging: squashed (1/3)
+b88650c11b1e SystemUI: Let Remixer choose notification app icons
+ffa4866f54cb SettingsProvider: Allow a default theme customization
+bb446feb2bf0 SystemUI: Draw the edge light above the light reveal scrim
+2db0111a2041 SystemUI: Blur the app behind the spin recents wheel
+4dfde935c723 base: Attest Wallet with a stable identity when KeyMint cannot
+3fbf9bab81f4 Optimize AbsListView to reduce click operation latency
+27b155e67ab3 touch: support tunable scroll touch slop.
+4ff10d2fb061 SystemUI: Add Clear Voice QS tile
+c25bccb8ad11 SystemUI: Wire edge light into RR
+90148bf4d6d0 SystemUI: Disable edge light glow intensity by default [1/2]
+0581fcb696c1 SystemUI: Improve edge light glow
+8e0581c08669 SystemUI: Add edge light glow effect [1/2]
+ce4263f52b04 EdgeLight: Use dozing status from provider directly
+c9dba64f340e EdgeLight: Make it work independent of ambient display notifications
+ee650082cb8f EdgeLight: Update effect animator
+db52fc3e2b2c EdgeLight: Do not run two moving effects at once
+af9c8c2f94ee EdgeLight: Introduce EdgeLight animation style
+7b791ef62c6b EdgeLight: Add animated flowing rainbow gradient
+f5e3442c02ee EdgeLight: Set initial stroke width once in init
+33f59b24a6d1 EdgeLight: Improve rainbow color implementation
+517f045e9f71 EdgeLight: Add rainbow gradient color mode
+49190c6423ff EdgeLight: Do not set paint alpha every frame
+a5c22d06128c EdgeLight: Add 4-side rounded style option
+55f17ee72fda EdgeLight: Allow customizing stroke width
+b4f33ce35f20 EdgeLight: Allow customizing pulse count
+a6cfa5abe21d EdgeLight: Remove animator when finished
+fe40e0268e90 EdgeLight: Rework color handling and remove redundancy
+e5976eae40d4 EdgeLight: Allow granular color modes
+827e1497795b SystemUI: Add edge light feature
+b0f7db692117 base: Generate a certificate when attestation keys are missing
+dd4f702a0583 base: Spoof the PIF build identity for Wallet and TapAndPay
+3a010a097eca SystemUI: Grow the Circles media card into the tall layout
+f6eca8abb875 SystemUI: Keep QQS off the lock screen at boot with face bypass
+bc75d99317d4 SystemUI: Replace the accent hue with saturation
+dd46fb0d86bb SystemUI: Let Remixer turn the accent hue
+e5ccd3e18c6d SystemUI: Fade the lock screen media card as QS expands
+164dba19b488 SystemUI: Stop squeezing the media play icon
+612d7029a63d SystemUI: Share the Circles media card between QQS and QS again
+a07b2a9d71ea SystemUI: Keep face unlock skipping the lock screen with media
+829ba8ae2979 SystemUI: Hold the Circles slider space while values load
+040c46362a43 SystemUI: Make the lock screen media play button bigger
+8a75b247bcd9 SystemUI: Stay on the lock screen for media with face unlock bypass
+9354760f2e7f SystemUI: Don't relaunch the task already in front from spin recents
+ba00e1730dac SystemUI: Don't share the Circles media card between QQS and QS
+7918e552b638 wm: Add API to listen for secure content in display
+2b28e6bd8704 SystemUI: Add a next button to the styled QS media cards
+d7ccd2e98c59 SystemUI: Keep lockscreen media with face unlock bypass
+78641f524130 SystemUI: Put Circles brightness and volume sliders by the media card
+6ea9451e40a4 SystemUI: Lay out the QS media card per style
+9cedac2ef740 services: Add freeform system service
+fe5795ea0d02 base: Add support for LMOFreeform service
+5f5f83719b11 SystemUI: Style the lockscreen media card
+a53532a1980a SystemUI: Style the QS media card with the QS style
+03423faedbdc SystemUI: Add Quick settings styles
+4ccedacb0efa SystemUI: Restyle the shutdown and restart screen
+798772df59c0 SystemUI: Redesign the power menu
+4cf2d4a3b3e7 Partially revert "Fix for the lock icon issue"
+5d9fcaaa9740 SystemUI: TunerServiceImpl: Safe concurrent iteration and modification
+428dccc94b51 SystemUI: Allow using tuner API for Global settings
+3ed98885a08f SystemUI: Allow using tuner API for LineageSettings
+98fa7b61fa6b SystemUI: Take the UDFPS animation scale from AuthController
+65de8fa975a8 SystemUI: Add status bar and QS header clock sizes
+23d09f146490 SystemUI: Use RR's Utils for the UDFPS resource packages
+e84544218c24 SystemUI: Play UDFPS animations for biometric prompts
+66275190a0a2 Add support for UDFPS icons
+e2639d1cc336 Bring back UDFPS animation [SQUASHED]
+96f12adacf4f SystemUI: Fix face unlock indication static calls
+506ac36bcc80 FaceUnlockImageView: Prevent statusBarStateController memory leak
+625615c1815b SystemUI: Add face unlock icon to keyguard blueprint
+bb4aea0568d2 FaceUnlock: Remove background behind indicator on lockscreen
+34bbaf3772b1 SystemUI: Implement bouncer face unlock animation
+0b9d17800741 SystemUI: Use proper tint for face unlock icon
+47acf0c6a90c SystemUI: Implement face unlock recognition animation and text
+85ff11390a30 ignore factory reset protection (FRP)
+01570c5617ed SystemUI: Compute the tri-state dialog scale factor locally
+6325a1186a9d SystemUI: Port the alert slider tri-state dialog to Android 17
+6d208d0b67ca Add Alert Slider user interface [SQUASHED]
+2ff93bee942f SystemUI: Render accent presets as tonal spot at the seed's chroma
+bdd6fc7055d4 SystemUI: Allow the content theme style for accent presets
+5d49354c602a SystemUI: Read pulse immersive state from CommandQueue
+879cc68c4802 SystemUI: Rename the ROM to Resurrected Remix
+b84ff9a30bcb SystemUI: Take restart row colors from framework resources
+755a245f2e44 SystemUI: Let Remixer lighten or darken the accent palette
+3b151996dcbc SystemUI: Redesign the advanced restart menu
+92691b8ee6b9 SystemUI: Keep the restart options in the power menu
+e4c752d9b2de SystemUI: Run pulse in its own overlay window
+9859af331ab4 SystemUI: Draw the QS header image
+6163ca977b88 SystemUI: Avoid reloading custom header on screen on
+13e6101aea1f SystemUI: Extend QS Header Image to support animated GIF/WEBP [1/2]
+456ca18e8459 SystemUI: Compress custom file headers properly
+e432a4e5f696 SystemUI: Rewrite and cleanup for daylight header provider
+093615ff2c55 QS Header: Fix memory leaks
+a70382afd240 SystemUI: Add QS Header Image customization [1/2]
+d89e4f541d38 SystemUI: Add slim recents and rename the wheel to spin recents
+b3a1e4046a5b base: Rename the spoof port from Evolution to RR
+a678df89eb6a base: Add method to restart SystemUI
+b7e55aa8c826 SystemUI: Open slim recents from the overview proxy
+3b4b807bad05 base: Let Settings change overlay packages for Remixer
+f6248274b2b0 GamePropsSpoofService: Replace Pixel 10 Pro XL spoof profile with Pixel 11 Pro XL
+bb3b2c1f6da2 base: GameProps: Treat empty config as loaded
+5431143a3a9b keystore: Don't force NO_AUTH_REQUIRED on TrickyStore imports
+91f648b8f4da spoof: Stage build type, tags, description and flavor for DroidGuard
+4108254a904a TrickyStoreService: Match revocation list serials
+331f086f218e spoof: Rework PIF and TrickyStore, add native refresh
+52363a5ac41e trickystore: fix KeyMint 3+ detection vectors in GENERATE mode
+0d925fd02a55 wm: Allow the signed PixelSystemService to observe tasks
+b984800ff6ff PixelPropsUtils: Use Unsafe to bypass final field write restrictions
+4d4faa83f5f6 PixelDeviceRepository: dedupe fallback data, add stable-build fallback
+8402a098beb2 security: pif/trickystore: align vending spoof with upstream, harden reflection and keybox validation
+1ba68426c8dc core: Fixing spoofing issues
+d79d7c1e4b00 GamePropsSpoofService: absorb PerAppsPropsUtils and fix lifecycle bugs
+a8bafa9ac00f core: PIF: align spoofing behavior with upstream PlayIntegrityFix
+7b5cd336e1d1 core: Sanitize keybox xml before loading
+be29e73a0736 core: Fix and remove deprecated api in certificate generator
+9e8ec4b9a1c1 core: Improve parsing keybox xml with StringBuilder
+6ef31739d921 core: Fix spoofing structure
+31a2b811b05b core: pif: skip SDK_INT spoofing for vending process
+12812e4ac679 core: Fix json parsing non-string values in PIF
+b4927234b99f core: Move trickystore, pif and game props spoof
+c490e62947fa core: Drop redundant Photos spoof
+f4e6d66a2112 core: Improve spoofs entry point
+b08f42b54e5b core: Fix stackoverflow in trickystore port
+3ba185b4fb1b core: Add play integrity spoofing
+89843af57b0d core: Add game spoofing
+57fb768b2475 core: Fix broken tee cert generation
+cb115369c15f core: Fix vbmeta digest abnormal state
+c27b8d926301 core: Add tricky store port integration
+9030c8950586 PixelPropsUtils: activate Mosey/Quick Share via GMS spoof in PP targets
+42bf960f8610 PixelPropsUtils: Refactor spoofing flow, cache settings, add dynamic profiles
+5d1f8efe4e93 PixelPropsUtils: Move from props to Settings switch
+a39bdf396d8f core: Introduce per-apps spoofing [1/2]
+c6ea704ff6de PixelPropsUtils: Implement Play Store spoof (spoofBuildVending()) [1/2]
+ee030284849e PixelPropsUtils: Skip play Integrity props in isolated processes
+fb4f478b2684 core: Dynamically inject Tensor features for Play Store compatibility
+660454529e72 System: Switch Tensor feature handling to user-controlled override
+a4d439090a39 ApplicationPackageManager: Drop tensor spoof prop
+df56724aaed5 Only spoof packages installed by Aurora Store and modify new API
+26fb1f64acfe PM: Force all packages as installed via Google Play Store
+c5e026345da9 PixelPropsUtils: Implement json-based game spoofing [1/2]
+566101c7f653 [SQUASH] Introduce PixelPropsUtils
+41d592ec584a base: Add pulse, slim recents, and header settings
+78f9b37e05d5 OmniJaws: Add column names for parsing for better readability
+d1db8fa7bc21 OmniJaws: Add HOURLY_PROJECTION constant for weather content provider
+286f3db4d5fd OmniJaws: Fix concurrency issues in client
+3d443ef659fa OmniJawsClient: Update default icon pack
+2e5f28708e87 core: Adding omnijaws front end hooks
+2670bb0dad84 core: Add OmniJawsClient
+71b11b09c8d4 Frameworks: Enable VoNR by default
+dee632a64ffd ImageReader: add nativeGetConsumer for Oplus Live Photo
+ea38ecaf8ef5 core: AHardwareBuffer fixes for oplus camera
+089eb549f729 display: Drop fusion ALS hard-zero samples in auto-brightness
+9c268349f0a6 DisplayManager: also forget the slider offset on the screen-off reset
+1b7be4795449 DisplayManager: optionally forget the manual brightness set on screen off
+
+   * frameworks/native
+31ae66b7df surfaceflinger: Flag fullscreen video layers in HDR layer info
+4711728f6b [ax_custom_rom_hide] blocking untrusted app lineage service checks
+808a280aab renderengine: Reuse the blur composition surface across frames
+fd5930d54a surfaceflinger: Sample far-apart regions in their own small captures
+1cd25fd4a7 surfaceflinger: Arm the panel test TE only while an overlay polls it
+5aaf014cd5 sensorservice: Forward only fusion sensors to the OPLUS fusion engine
+0d9407baec surfaceflinger: Don't treat glass light moves as user activity
+fd146a2b4a CompositionEngine: Report expensive rendering only for blur
+43c0bbb3c9 renderengine: Draw the glass shadow only where it falls
+604679e459 renderengine: Don't copy the screen for glass that only shows its blur
+8940843dcf renderengine: Draw RR's lens edge on frosted glass
+e4b6835837 ui: Carry RR's lens edge in blur regions
+3017eeaa2f renderengine: Catalyxx glass: frost right up to the edge
+9ac6070019 renderengine: Keep a fixed light on glass that melts into fixed-light glass
+bee1ab468c renderengine: Melt Catalyxx glass together
+d31e7597e8 ui: gui: Carry how far Catalyxx glass melts in blur regions
+b3ca0cd39e renderengine: Draw or copy only the part of the display a blur reads
+491a05c175 renderengine: Keep the full blur under adaptive clear Catalyxx glass
+0df4a99202 renderengine: Blur clear Catalyxx glass only as much as it needs
+059d9de4e3 renderengine: Skip Catalyxx glass's rim work in its flat middle
+912291f3bc surfaceflinger: Let Catalyxx glass keep a fixed light
+6c920e9e6e surfaceflinger: Let Catalyxx glass's light follow the phone's tilt
+538a7c4451 renderengine: Light Catalyxx glass from the display settings
+656f6dec23 renderengine: Give Catalyxx glass its own color, smoky over light content
+cd455235d7 ui: gui: Carry Catalyxx glass's own colors in blur regions
+71e8921710 CompositionEngine: Don't copy blur regions in the planner's dump
+0817fd808e renderengine: Draw Catalyxx glass regions as glass
+086c506659 ui: gui: Carry Catalyxx glass settings in blur regions
+fa5f6128db renderengine: Remove RR's Liquid Glass lens
+e4473fe0c7 libgui: Allow Num Buffer slots to be increased
+4c0472d103 Disable useless Keystore features
+8f0fe4d8b9 renderengine: Bend the sharp scene at Liquid Glass edges
+d44126328b surfaceflinger: Light Liquid Glass from the tilt sensor
+7ccef652aa renderengine: Add Liquid Glass to background blur
+ac6a8533cd build: Fixing dalvik|art|usap tuning regressions
+ff6291f9d0 build: Adding 8gb/12gb/16gb dalvik heap configs
+e5b287bbed nativewindow: Recognize Qualcomm vendor YUV formats in formatIsYuv
+6ef2d85a34 surfaceflinger: RefreshRateOverlay: optional panel refresh rate source
+9b831ac5eb sensorservice: fusion: force virtual dispatch for the fusion handles
+ac5cf7f95d sensorservice: fusion: latch RGB path and remap ExtImpl's -1 handle
+35c6e1c28b sensorservice: Drive the fusion engine's onSensorFound + SensorDeviceExt
+59b43757ca sensorservice: Load the OPLUS fusion light sensor (dodge)
+
+   * hardware/lineage/compat
+145e7d8 compat: Ignore the 16K page-size check for the 4K-aligned prebuilts
+
+   * lineage-sdk
+b10b4775 sdk: Leave out a network traffic readout squeezed narrower than itself
+e56244e0 sdk: Let network traffic report how wide it draws
+7f26dca6 sdk: Add a sample traffic preview mode to network traffic
+699e40f3 sdk: Log network traffic visibility checks when debugging
+66cd0846 sdk: Let network traffic show in the shade header
+e46aa2f6 sdk: Draw network traffic in eight styles with eight arrow sets
+f4806957 sdk: Add network traffic look and behavior settings
+630868be Add three fingers swipe actions [1/3]
+3eacf0b3 lineage-sdk: Accept the neon ring, slim pill and big percentage battery styles
+35dec0fb sdk: Rename the ROM to Resurrected Remix
+d9144743 sdk: Keep boot working on a settings database downgrade
+
+   * lineage/scripts
+5170682 scripts: Read product vars from vendor/rr
+
+   * manifest
+44b5e8e manifest: Pin LineageOS as of the December 2026 rebase
+27d7679 manifest: Move the sm8850 PAL pin to its member layout commit
+09b7110 manifest: Keep the OTA repo out of the public manifest
+7652a5e manifest: Fork packages/apps/Dialer
+313b386 manifest: Fork packages/modules/Bluetooth
+ce96659 Sync the Updater, Report a bug and Stitch only for official builds
+e574d2d manifest: Add GameSpace
+985d362 manifest: Fork hardware/lineage/compat
+63bf2ce manifest: Fork the sm8850 sepolicy_vndr
+bf62a09 manifest: Fork the sm8850 display core and hal
+75d77bf manifest: Pin LineageOS as of the November 2026 rebase
+3585572 manifest: Add vendor/gms from GitLab
+51c4d0a manifest: Fork packages/services/Telecomm
+b448e2b manifest: Pin the LineageOS translation imports
+9c4ebe8 manifest: Fork device/qcom/sepolicy_vndr/sm8550
+90c9a2e manifest: Fork external/bouncycastle
+94eeb04 manifest: Pin frameworks/hardware/interfaces to f80da5a
+26bddb1 manifest: Pin system/core and system/usb to add aoad
+a497a2f manifest: Add FaceUnlock
+359a14c manifest: Pin hardware/google/interfaces to 17741d2
+c7824fa manifest: Explain org access and the pin
+1ae6431 manifest: Pin LineageOS repos to what RR is built on
+8674234 manifest: Match the tree: drop Canvas, add pixelworks interfaces
+7466545 manifest: Track art
+52aebf1 manifest: Track packages/apps/BugReport
+babf8d2 manifest: Track the sm8750 display hal and intf forks
+50d2e23 manifest: Remove OmniStyle and RRWallpapers
+2c8a5f7 manifest: Remove packages/overlays/Resurrection
+8abc8c4 README: Add the banner
+918b1f1 manifest: Track vendor/OTA from main
+669c857 Initial Resurrected Remix manifest
+
+   * packages/apps/Dialer
+ab61e9ee4 Dialer: Add more translations
+6caba6c97 Dialer: Only watch for a flip when flip to mute is on
+723dadb3c Dialer: Skip the VoIP refresh for notifications that are not calls
+becb8f9bd Dialer: Coalesce call log and contact reloads
+4187689f5 Dialer: Cut the search and recents work on the home lists
+a40eeb509 Dialer: Share caller photos between list rows
+6f2d71497 Dialer: Let the live call decide spam and verification status
+e3fe600a4 Dialer: Keep a refused VoIP recording start from crashing
+abdf06c55 Dialer: Let the caller screen read the wallpaper
+6346e62cf Improve incoming VoIP calls handling
+2cd19fc5a Polish expressive design
+d255e40b6 Fix local voicemail audio routing and call lifecycle
+3d83891a1 Implement on-device Local Voicemail service and preferences
+07eb318d5 Add share and delete actions to call recordings
+2314cef1c Keep call indicator readable in light mode
+f30a8f017 Add automatic VoIP call recording
+6d22229f2 Add auto call recording modes
+3f333043d Add initial VoIP call support
+ced20b372 Allow hiding up to two navigation bar icons
+66f465b30 Fix bottom sheet bounce on excessive dragging
+54c506ea7 Add call statistics to settings
+819573229 Move recording to caller screen first page
+0d5640581 Fix call history sheet bounce on fast upward swipes
+bf08566dc Keep dialpad suggestions from shifting call controls
+174077511 Add numeric speed dial option
+93dc26647 Improve contact search in expressive layout
+0dfa2fb22 Improve Material 3 Expressive UI
+5448e4ad7 Add optional expressive layout with bottom backspace
+b808d0801 Animate dialer icon in call screen
+90686483e Allow set quick responce messages
+2823682aa Fixed the in-call keypad duplication issue
+39f4f7aa9 Prevent stale missed call notifications
+41312558f Bump up version
+674e345d0 Add swipeable six-control call pages
+090c5ae71 Restore rounded call control clickability
+ad5aa9ca7 Handle second-call notification and canned response crash
+c963eeb92 Smooth call-ended screen exit transition
+6534275f5 Rework rounded call controls
+440d4e167 Fixed secret-code handling
+4fe600fe0 Use blurred wallpaper and add HyperOS caller avatar
+f2d5d6a14 Drop floating navbar’s shadow
+2400c6fbf Add independent call screen control UI and switch style
+37b441dcc Group same-name contacts with a default-enabled option
+8abcb4f11 Fix recent dial alignment
+13e471b69 Detect spam callers from CNAP names
+666b86f62 Announce saved contact names for caller ID
+e35e08c4a Hide keyboard when scrolling
+1df503432 Add compact floating navigation bar option
+d5ae1097d Show multiple keypad contact matches
+952f2d10f Prevent duplicate favorite contact cards
+5c4f2ded8 Load high-resolution contact photos fullscreen
+f1882b9cf Add proper rounded icons for dialer settings
+cd6c5d1e9 Add call history import and export
+921406863 Increase cookie avater size
+9f9ee5d93 Add opt-in external audio auto-answer
+7ca44fb39 Add opt-in caller name announcements
+b873252c6 Show carrier spam warning avatars in recent calls
+36e09f70a Restrict Google-style call swipe gestures to the pill
+427f46ce1 Refine ListPreference dialogs
+b2c61c97b Bump up version
+3a0a6d28e Prevent content flicker when switching contact tabs
+7d5f2abf2 Restore DTMF tones on dialer keypad
+00b65989d Add option to hide saved contact numbers on caller screen
+b6945c60d Soften caller screen top gradient
+3c4e161c7 Improve active call control contrast in monochrome mode
+8a700be08 Keep Recents call swipe green across themes
+e739ffb14 Hide empty call status chips
+ebc4b5ef7 Add carrier spam and caller verification support
+0f8ac76b7 Add Google-style incoming call slider
+8c7c71b9b Add mute action to active call notification
+f9a4a142c Add option to show status bar on call screen
+e9a54af70 Add haptic feedback to settings preferences and switches
+a36ab76a6 Handle CNAP updates and respect caller presentation restrictions
+63a3b4452 Remove label from bottom keypad button
+8b126e6e4 Exclude some parts from monochrome mode
+68f5a654a Refine non-fullscreen caller layout with Material cookie avatar
+006ee1918 Add random fallback caller images for incoming and outgoing calls
+fa5871c3a Add optional iOS-style answer and decline buttons
+b686cefb0 Replace custom icons with Material Symbols Rounded
+40ec7c4b3 Fix keypad press animations for single taps
+b1d53c01b Add wavy recording playback progress with timers
+d6210a2dc Add monochrome theme with light and dark support
+8dace46fd Show SIM numbers in recents and call history
+42b3dab68 Fix date header animation when expanding recent calls
+a2d02c8ad Add WhatsApp chat option to number long-press menu
+03155a45f Toggle call audio on single tap when Bluetooth is unavailable
+7c6bf0d25 Dialer: Bring in new google dialer icon
+a8cec4f17 Make caller screen fullscreen
+a0c967e7b Smooth incoming call button glow
+55f92279e Initial beta release
+49b57660c Dialer: Per-number call recording switch and recording history
+24cdb358c Dialer: Initial compose redesign
+fc3e2db94 Dialer: Set proper notification extras for ongoing call
+28a9153e0 New translations (#154)
+30494bf2c Dialer: Add primary color for incall ui
+93a7dc6d2 New translations (#150)
+cf3e2a896 Update Crowdin configuration file
+35968aecb Fix incoming video calls after AndroidX migration
+b4eef35ae Dialer: Fix crash on voicemail notifier
+e1c3d1358 Fix crash when dailer cannot write settings
+23ec85074 callrec: catch exceptions from reset() when releasing MediaRecorder
+632114311 callrec: bugfix: file descriptor leak in CallRecorderService
+77829dc52 callrec: remove no-op implementations of interfaces of call recording UI
+ba8cebc1a callrec: never allow access to call recordings through the FileProvider
+2b119d77e Dialer: Revamp swipes to new functionalities
+fe3c8061a Dialer: Introduce swipe to call
+f80018935 Dialer: Fix statusbar on light theme
+8b120d3c7 Dialer: Properly set navigation bar theme
+1b60ec879 Dialer: Rework empty illustrations
+c2085dca3 Dialer: Move Sensor settings to Other settings
+1d1c39a09 Dialer: Add toggle for post call snackbar
+92b322bfb Dialer: Add ability to set full screen photos for calls
+ce21d01bc InCallUI: SmartMute
+731d23623 Fix NPE in InCallPresenter
+c387fbc56 Fix to show voice mail notification icon for multi-sim
+59b47c8a8 Dialer: Add option to disable proximity sensor
+8bd566fd4 Dialer: Enable auto call recording for all
+03b75072f Autostart call recording implementation
+193dc0e30 Dialer: Make recording names sortable
+5a66eaab8 Dialer: Enable call recording for all
+
+   * packages/apps/GameSpace
+f247933 GameSpace: Keep the refresh rate hold in the session's own user
+b510d2a GameSpace: Add a notification glow switch
+132a9ba GameSpace: Add a refresh rate control to the game panel
+c9ba266 GameSpace: Add game profiles
+11d7f65 GameSpace: Write interventions to the game_overlay device config
+62237b9 GameSpace: Show bypass charging when the bypass service supports it
+538b4e5 GameSpace: Add more translations
+
+   * packages/apps/LMOFreeform
+7f9262b LMOFreeform: Add more translations
+
+   * packages/apps/Launcher3
+ec2e84ad6f Launcher3: Pass the closing folder through the glass helper
+5b0f893092 Launcher3: Drop Spanish strings that strings.xml now carries
+da5091fbb1 Launcher3: Add more translations
+1dc0ebb244 Launcher3: Fade folder glass as the home screen blurs
+b662b801c2 Launcher3: Start clean installs on the 5x5 grid
+00c7538e86 Launcher3: Don't cancel the home reveal from its own state change
+2b818cb926 Launcher3: Keep the static icon for clocks that can't animate
+c7c3e78bfb Launcher3: Pause the Flatline trace while home is covered
+6d0d6481c7 Launcher3: Send a recents card to the Workbench without going home
+6a6793f29f Launcher3: Keep custom widgets out of AppWidgetService
+b2ce67860e Launcher3: Open the running services settings page
+88702e7a2c Launcher3: Fan the OriginOS recents pile out like a deck
+65646970d4 Launcher3: Restore stock home gesture
+499757ff47 Launcher3: Restore stock folder motion
+238f0cb686 Launcher3: Cancel folder unlock prompts with their launcher
+99d509698c Launcher3: Gate the Workbench task menu
+3d6e1a40e4 Launcher3: Send recent tasks to the workbench
+a4dca0f19b Launcher3: Follow the finger on the Origin home gesture
+ab51bd36dc Launcher3: Open folders in layers with Origin transitions
+6a3fcbebfa Launcher3: Add an OriginOS stack to the Recents card styles
+cb92a516f5 Launcher3: Size 6x10 icons like the app drawer
+159c9cc380 Launcher3: Drop Open from small folder menus
+f4186022fb Launcher3: Set a folder's image from its style sheet
+1157910076 Launcher3: Keep the hierarchical hero sharp
+8007fe520a Launcher3: Keep content on glass folder cards readable
+dcde333e9e Launcher3: Morph folder corners with the card
+07392e90e0 Launcher3: Keep a locked folder with one app
+79a80fdf2b Launcher3: Style a folder from its menu
+7ee3195641 Launcher3: Let a folder's style choose its glass
+d8cea89b5d Launcher3: Keep a style for each folder
+3b72d57972 Launcher3: Lock folders behind the screen lock
+287a9bc12a Launcher3: Put folder cards on Catalyxx glass
+a91f74a399 Launcher3: Let glass draw folder cards
+f884ce53bf Launcher3: Open a big folder when a dragged app holds over it
+7779dc91c8 Launcher3: Give big folder cards smooth corners
+0b87abeef5 Launcher3: Peek half a page instead of the big folder tip
+b76c0d7f06 Launcher3: Stretch big folder page dots like a worm
+f264681ca1 Launcher3: Spring folders into place from Enlarge and Shrink
+3606480aac Launcher3: Keep a resized folder's animation where the folder was
+576f39d416 Launcher3: Ungroup a folder from its menu
+8691ea085a Launcher3: Delete a removed folder's thumbnail
+76d9507ddc Launcher3: Rename a folder from its menu
+f4f52d26f6 Launcher3: Add list folders
+34c552a89e Launcher3: Add circle folders
+dff26388cb Launcher3: Draw one-row folders as pills
+8830379b7a Launcher3: Pick a big folder's layout from its menu
+05902f124c Launcher3: Save a layout for each big folder
+03fb18d7be Launcher3: Open a big folder from its name
+796ed30908 Launcher3: Show eight apps and a stack of the next four in a big folder
+f536fe197a Launcher3: Load every app a home screen folder shows in full quality
+b932c3f163 Launcher3: Show nine apps in small folders
+f7a50e2ea3 Launcher3: Lay out home screen folders through one preview engine
+17aabb377b Launcher3: Keep a folder's options when it's copied
+558dd0be4e Launcher3: Absorb a closing app into RR Island's lens
+06c46a5213 Launcher3: Fly a closing app into RR Island
+bfff702978 Launcher3: Parse the themed icon map again after an overlay change
+bba84dbdf3 Launcher3: Add 6x10 app grid
+095c7b1593 Launcher3: Restart for the Google app only when it first appears
+04924b7cbc Launcher3: Skip the card's buttons when reading a game's teams
+f0b19592c8 Launcher3: Add Spanish translation for settings and Quickspace
+a2099dfc00 Launcher3: Read folder glass from RR's glass settings
+6cdf5e6ac6 Launcher3: Show live scores in At a glance
+eba1c77ab2 Launcher3: Put folders on Catalyxx glass
+db5c446ace Launcher3: Clear a folder's reveal clip when it finishes opening
+c729ca3507 Launcher3: Let Catalyxx glass draw folders
+4f64b56479 Launcher3: Let the Flatline glance move at rest
+87e6246fe0 Launcher3: Add the Flatline At a glance styles
+86a7d94a16 Launcher3: Give Neon sign and Glass two rows in the home preview
+039dd599a0 Launcher3: Turn a big folder to the page a dragged app lands on
+4be19248ad Launcher3: Space a big folder's apps out over its card
+95273d77a9 Launcher3: Show a big folder's page dots in place of its name
+6548197be8 Launcher3: Grow a big folder less under a dragged app
+0f559a92c1 Launcher3: Give big folder cards fixed round corners
+a15eae0489 Launcher3: Let a big folder's card cover its rows
+1ab91db27f Launcher3: Add a switch to start new folders big
+b70989aa84 Launcher3: Show each app's notification dot in a big folder
+aee5af4444 Launcher3: Swipe through the pages of a big folder
+4d06410c6e Launcher3: Enlarge and shrink folders from the long-press menu
+7fca458ff3 Launcher3: Let a folder keep any size that fits the page
+afe32649ca Launcher3: Fit three rows of apps in a 2x2 folder
+93f241e3c4 Launcher3: Give the 4x6 and 6x7 grids a drawer cell width
+f0dcf85044 Launcher3: Drop the rotation resource Voltage now defines
+0792deb3e1 Launcher3: The lock state only touches the icon when it is a chip
+5199e67442 Launcher3: Only the launcher's own widgets can toggle the radios
+1d31a4288f Launcher3: Themed icon tuning sits by Neon, shows with the Themed style and previews real apps
+830b21f1c3 Launcher3: Neon is a pack in the icon picker, with a way back to the app's icon
+8475465d9f Launcher3: Minimize per-frame allocations and calls in RecentsView
+7963130263 Launcher3: Minimize per-frame allocations and calls in QuickstepTransitionManager
+6f4bcda765 Launcher3: AllApps: Minimize hw layers only when necessary
+4be6cbf54f Launcher3: RR's widgets take the neon look, poll lightly and can toggle data
+08a8c862d7 Widgets: Update colors
+837715fc7f Improve tile widgets structure
+dce02cf91d Rising Widgets: Add wifi/data/bt widgets
+3af714cdaa Launcher3: Introduce RisingOS widgets
+7edb8cc5c8 Launcher3: Four overview buttons fit one row
+7c9695860e Launcher3: Add smooth press animation to all action buttons
+b547557dce Launcher3: Improve overview buttons colors
+5db483c11a Launcher3: Increace overview buttons transparency
+e4430b8a44 Launcher3: Redesign the overview buttons
+a164dc0845 Launcher3: The recents swipe action uses RR's gesture state and needs LMOFreeform for a window
+cddec936d9 Launcher3: Add split screen option for Recent app swipe action
+7dd5eb049f Launcher3: Add scale-down visual feedback for freeform gesture
+2b7e4e959f Launcher3: Use ticking vibration effect for freeform gesture
+b372ef4e64 Launcher3: Add swipe up gesture for freeform mode Introduce a new gesture in the recents/overview screen. Swiping up & hold on a recent task will now launch the application directly into a freeform (floating) window. This feature ports the original Xposed logic authored by ZL114514 & refactored by Mahmud0808 from the PixelLauncherEnhanced project to be natively integrated. Replaced Xposed method hooks with direct native launcher calls.
+fb15fb4acb Launcher3: The task menu still needs Toast for Kill app
+27b7c69761 Launcher3: Clear all leaves locked apps alone
+c404ea1cba Launcher3: make lock gesture toggleable
+965c1e4e1c Launcher3: Make the recents lock task-menu action dynamic
+a7c9592aa9 Launcher3: Add locked-state visuals to overview app chip
+f9a7bd6733 Launcher3: Add dynamic lock icon swap on app chip bar
+587f54a5cc Launcher3: Polish the swipe-to-lock pill
+140c55cb94 Launcher3: Implement swipe-down-to-lock in Recents overview
+ddd746d110 Launcher3: Stack, iOS and OxygenOS join the one Recents list, with an accent front card
+99498590f2 Launcher3: The recents corner slider reaches open cards
+73207b898d Launcher3: Add recents task corner radius setting
+38b19975cb Launcher3: Fix stack recents dismiss reflow
+3a70324647 Launcher3: Fix custom recents animations and OxygenOS stacking
+f38f88156f Launcher3: Remove recents view animation styles on tablets
+dd4f8716b7 Launcher3: Apply custom recent view styles immediately
+6cf8ceaf87 Launcher3: Add custom recent view styles
+31e343f85b Launcher3: The drawer layout switch gives its rebind a reason
+9f405af7fc Launcher3: Introduce CaddyCardSelectorPreference in app drawer preferences
+b49654e603 Launcher3: Add app drawer folder support
+bab942968a Launcher3: Allow set Custom folder thumbnail
+542cebb936 Launcher3: One icon's size and name are set from a Resize row
+a716ab07be Launcher3: Implement resizable workspace folders
+7d895a8ee8 Launcher3: Add per-icon home screen resizing with saved size overrides
+c916aeb7c8 Launcher3: Style icon picker as a blurred bottom sheet
+e7920de9cd Launcher3: Add icon search support in custom icon
+3e6c8750b5 Launcher: Add per-app icon picker
+67649724ec Launcher3: Import the constant the overscroll haptic uses
+da3e7e2fd8 Launcher3: Add app rename feature
+a33875cdbe Launcher3: Set default fling velocity scale 25
+47a807c57e Launcher3: Trigger overscroll haptic on spring start, not end
+a42dd9d73a Launcher3: Implement configurable spring-based bouncy overscroll
+7389d05557 Launcher3: Add spring-based bouncy overscroll to app drawer
+9d7d54474d Launcher3: Add blur for homescreen popup menu
+9b730d9db3 Launcher3: The dock search bar is drawn by the launcher unless a widget is picked
+49c65bbb65 Launcher3: Fix potential NPE with QSB layout
+693c9ba0ba Launcher3: Add AI search icon for Gemini
+809818da04 Launcher3: QsbLayout: Set up icons in uniform way
+44ef4136a1 Launcher3: Adjust QSB width to align with hotseat
+61213be61c Launcher3: Fix crash when using QSB with taskbar in landscape
+ab5acf3aea Launcher3: Allow setting stroke width for hotseat search bar
+477c7a0563 Launcher3: Allow setting transparency for hotseat search bar
+8aef9e0e55 Launcher3: Make google icon in dock searchbar clickable
+bc8a1eb3e5 Launcher3: Add ability to change corner radius of Dock search bar
+d4e62258df Launcher3: Add toggle to theme dock searchbar icons
+84e787d675 Launcher3: Enable lens icon for dock searchbar
+b7a0372f6f Launcher3: Implement Hotseat searchbar
+d743f2918c Launcher3: Set themed icon scale default value 100 [2/2]
+7426f4c379 Launcher3: Themed icon customization [1/2]
+af2ffd0222 Launcher3: Count badges draw their own shadow
+b413660c1f Launcher3: The added grids use RR's default layout and folder style
+3e3209043c Launcher3: Fix custom color not working in Legacy Fullscreen mode and improve consistency
+3330c872b8 Launcher3: Fix custom color not working in OneUI style (vertical paged) and refine fullscreen behavior
+cca7291e48 Launcher3: Implement advanced color picker with HSB and RGB controls for app drawer background
+a242288386 Launcher3: Allow custom background colors for the app drawer
+1f74a7cd80 Launcher3: Add notification badge counts
+25ec9370ab Launcher3: Allow to always show page indicator dots
+4d2f549df3 Launcher3: Add 6x7 app grid
+9edc6a4511 Launcher3: Restore 4x4 workspace
+08948955be Launcher3: Add 4x6 app grid
+92f4cfa615 Launcher3: Translate into the remaining Android languages
+beef03540a Launcher3: Translate into European Portuguese and Traditional Chinese
+014d7b766e Launcher3: Translate into French, Turkish and Simplified Chinese
+77205eb05f Launcher3: Translate into Russian, Indonesian and German
+ec38e49bec Launcher3: Translate into Spanish and Brazilian Portuguese
+7a5b2fa8f1 Launcher3: Add translations
+a27e26985f Launcher3: Drop Liquid Glass
+b38bba7833 Launcher3: Liquid Glass long-press menus and dock
+5a02b3a537 Launcher3: Let Liquid Glass turn blur off for home and recents
+e8aff81c44 Launcher3: Icon style choice and neon icon options
+0ae2d78cdb Launcher3: Add the neon icons switch
+ebc76df7a4 Launcher3: Let swipe up and hold over the Google feed reach recents
+0e5e01f22b Launcher3: Stop re-adding QuickSpace to the first page
+79bb7fba17 Launcher3: Let swipe up work over the Google feed
+391291fe38 Launcher3: Give the Neon sign and Glass glances two rows
+f954aec51b Launcher3: Add the Glass At a glance style
+8bcaf81657 Launcher3: Add the Neon sign At a glance style
+e4af57e8b8 Launcher3: Add the Orbit At a glance style
+31197fe8ab Launcher3: Let any QuickSpace layout bind its own data
+dd2ff60948 Launcher3: Let Pixel Setup open the All Set screen
+96a87b1506 Launcher3: Drop the Voltage branding
+b9fff30b58 Launcher3: Build against the RR framework
+f75cb9bb0e Launcher3: Remove the Storage and Contact Scopes shortcuts
+74a3632716 Launcher3: Hide the floating window shortcut without LMOFreeform
+dc0e4a648f Launcher3: Rename the ROM to Resurrected Remix
+db9b8a1008 Launcher3: Send the overview gesture to slim or spin recents
+6077b9a257 Launcher3: Support recents blur in RecentsActivity
+da73ea5128 RotationHelper: Account for mForceAllowRotation in setIgnoreAutoRotateSettings
+1b6528862b Launcher3: Add resource to allow rotation
+35437c99d7 Launcher3: Fix hotseat side spacing when the search bar is disabled
+e7c93be911 Launcher3: Let home/back/recents be always long clickable
+1094949110 Launcher3: Don't double-apply top inset to All Apps search bar
+e7b3938706 Hide app search results of profiles in quiet mode
+fada592659 Launcher3: Handle home button double taps
+dd1d03608f Launcher3: Inject events for taskbar long press actions
+0aeeabf790 Launcher3: Implement auto open keyboard in drawer setting
+e8ec6f6678 RecentsView: Unconditionally hide split option for Go-enabled targets
+36a77d4682 Launcher3: Fix sorting in zh-Hans-CN
+b9bb5a39f4 Disable all caps from Personal and Work tabs
+3ec9786092 Update search icon to match Settings
+
+   * packages/apps/LineageParts
+417a576 LineageParts: Add more translations
+2630622 LineageParts: Look up the single tap gesture once per mapping update
+afae203 LineageParts: Show ambient display on an unassigned single tap
+1745b25 LineageParts: Lay out network traffic like the design
+8028068 LineageParts: Add network traffic styles, arrows and options
+f2b6e77 LineageParts: Translate into the remaining Android languages
+813e937 LineageParts: Translate into European Portuguese and Traditional Chinese
+55a1d80 LineageParts: Translate into French, Turkish and Simplified Chinese
+639a971 LineageParts: Translate into Russian, Indonesian and German
+de4a22c LineageParts: Translate into Spanish and Brazilian Portuguese
+700c87e LineageParts: Stop sending stats to LineageOS
+bd8e552 LineageParts: Add the big percentage battery style
+c19195b LineageParts: Add the RR neon ring and slim pill battery styles
+8d85eb4 LineageParts: Add status bar and QS clock size sliders
+2667f07 LineageParts: Rename the ROM to Resurrected Remix
+66082ae LineageParts: Show Resurrection Remix in the English settings title
+
+   * packages/apps/Remixer
+8081da4 Remixer: Add Lightning to the charging animations
+0e67e46 Remixer: Keep the edge light preview trigger out of backups
+1bc81f3 Remixer: Preview an edge light moment from its page
+be083ba Remixer: Add color presets for the edge light moments
+f012b20 Remixer: Add two edge light moments
+1b273ce Remixer: Add the Gaming page
+46c6fc3 Remixer: Island: Pick the battery ring's style from drawn tiles
+4ac1685 Remixer: Island: Pick the battery ring's Show from a segment row
+7a5b8ec Remixer: Island: Call the Battery options Saving power
+c2de9a2 Remixer: Island: Add battery ring options
+f835dd0 Remixer: Island: Add a vertical position
+14e73a4 Remixer: Add more translations
+
+   * packages/apps/Settings
+d8942b3d2d5 Settings: Add more translations
+e18b5ffa8d7 Settings: Declare the Now Playing page
+7cc8b31c3c1 ChooseLockPassword: Decrease minimum pin length for auto confirm
+df790e5d63c Settings: Declare the screen-off animation page
+1f8fe816f93 Settings: Declare the icon colors page
+f302ae867ad Settings: Declare the back arrow page
+f9fc3648c9d Settings: Declare the depth clock editor
+0b472f07c74 Settings: Link TensorFlow Lite for the depth auto cut
+796664fa8a8 Settings: Share images to the depth subject studio
+3928b894772 Settings: Declare the depth subject studio
+d324fd7e23b Settings: Link the depth renderer
+920ae061e46 Settings: Keep the Workbench shortcut out of other Settings tasks
+db2e32906e8 Settings: Remove the Depth wallpaper page
+72fde61622f Settings: Link the Depth wallpaper page
+a037a75d0a8 Settings: Use the lineage switch for per-app volume
+9e383d6ebd4 AppVolumeSlice: Allow querying icon of apps installed by any user
+1d0e43a53cb Settings: support per-app volume [3/3]
+41b0f4e6cb4 SystemUI: Implement LG knock code unlock option [2/2]
+ecec7fcd8d5 Settings: Link the Workbench settings page
+e2252389fa8 Settings: Declare the Workbench shortcut
+44377bb6678 Settings: Link the QS motion engine and page
+1470f8f5cfd Settings: Link RR Island's views
+b87f78cbda8 Settings: Hide Now Playing without a sound trigger HAL
+a77e923269e Settings: Follow QuickSwitch for navigation mode availability
+e9bcb3d4867 Settings: Declare Remixer's volume panel page
+d6c29254c40 Settings: Add Remixer's charging animation pages
+336f1e5f1e1 Settings: Declare the Remixer icon style picker
+211a9161a59 Settings: Fix per-SIM ringtone availability with eSIM / empty slots
+0d5369b152e Settings: Phone ringtone setting for Multi SIM device [2/3]
+c70136c2892 Settings: show per sim ringtone
+ada2e9f42c9 Settings: Add Game Space support
+1c8cb7783fb Settings: Start in-call vibrations off and say when they buzz
+95959dfb1d0 Settings: Incall vibration option [3/3]
+1af272dda3f Settings: Declare Remixer's Snake
+66dcac96888 Settings: Add the Liquid Glass melt activity and preview permissions
+02d81298ec0 Settings: Drop the posture guidance strings LineageOS now carries
+578c6c6e38f Settings: Take the Pixel Launcher hint overlay helpers from RR's Utils
+2abb4d77449 Settings: Support hiding gesture hint in NexusLauncher
+aa1d0edd513 Settings: Add PixelLauncher to allowlist for settings search
+ab2617e18b2 Settings: Translate into the remaining Android languages
+40058f6d004 Settings: Add the Settings style picker activity
+77870bf72d5 Settings: Drop the Lock Stage activity
+9d353938004 Settings: Translate into Spanish and Brazilian Portuguese
+e2d16ee0bb5 Settings: Add translations
+79d3f3a60db Settings: Open the Nightstand page
+0399897fc76 Add the rest of Cloudflare and Quad9 Private DNS options
+62740ee4155 Settings: Add more DNS providers
+cdebc4b5183 Settings: Add AdGuard DNS as a private DNS Provider
+5265fc83392 Settings: Fix custom Private DNS hostname being overwritten
+38d22fe3959 Settings: Declare the Lock Stage page
+52605f57462 Settings: Declare the Haptic Remix page
+07ee0ed436a Settings: Open Remix Modes and take Look requests from SystemUI
+3b7c3882f93 Settings: Build Clear Voice only when the device asks
+b5ce4673959 Settings: Add a posture guidance page for face enrollment
+edfaf056e85 Settings: Keep the face intro and education for Sense
+a8afe7226a6 Settings: Open Remixer's Now Bar show page
+b9d08d7ffe5 Settings: Add a Now Playing row to Sound & vibration
+00ec40b05a1 Settings: Turn Settings back on in clone profiles that lost it
+b932dce2a95 Settings: Allow configuring haptics for wake gestures [2/2]
+faac2ad1e86 Settings: Allow showing Ambient instead of fully waking [2/2]
+7312d4111c1 Settings: Move to lowercase of "Apps" in Cloned Apps title
+ac7877de608 Settings: Enable app cloning
+5364da26450 Settings: Make all user apps cloneable [2/2]
+e772fdb91f5 Settings: Make AppCloning independent of DeviceConfig
+4fd8b497217 Settings: Drop the clone profile app hiding from CloneBackend
+022de31f4a8 Settings: Open the installed ringtone picker
+4556dc7f7f6 Settings: Add config to display Now Playing
+d747070ff75 Settings: Don't show the clone profile's system apps in the drawer
+3cce1134818 Settings: Switch homepage layout for style v1
+b87d1bc44fc Settings: Don't rubber-band the homepage at the end of a scroll
+2bdad24ac07 Settings: Accent edge and icon on the RR search bar
+468d8f54758 Settings: Move the RR homepage rows into category pages
+1535812a2eb Settings: Float a thinner search bar at the bottom of the homepage
+68811a27c8a Settings: Drop the gesture recorder
+2e6a3e5214c Settings: Declare the look editor
+6c8fbaadeb2 Settings: The app sidebar entry in Apps opens Remixer's page
+e7a0283bfab Settings: Hide Pixel Clear Calling from Sound
+9e6d98caa1c Settings: Open Looks from rrlook: links, declare the look scanner
+46b9b056c06 Settings: Declare Remixer's weekly backup job
+8f2bc10d349 Settings: Open Remixer's Now Bar, backup and charge report pages directly
+895a40f3dfa Settings: Declare the gesture recorder
+4c7d4c1a76e Settings: Declare the Remixer Looks page
+75b3ef9bbfa Settings: Android version opens Ring sync
+9c9bcb58065 Settings: Declare the Remixer quick launch page
+eb0382baf80 Settings: Declare the Remixer boot animation picker
+e543ae78c00 Settings: Declare the Remixer clock face picker
+cc1bf19a5e9 Settings: Draw other apps' homepage entries as accent rings
+980b7bda2d9 Settings: Show the haptic profile picker in Vibration & haptics
+ead3e03bf92 Settings: Use the live neon ring entries on the RR homepage
+6baf0339e1e Settings: Wire Oplus Clear Voice from vendor/oplus/clearcalling
+80855885e3a Settings: Apply the RR row layouts on About phone
+db32cbb806a Settings: Hide the account header above the About phone banner
+d027917e8e0 Settings: Lay out About phone for the RR redesign
+431f41213c0 Settings: Declare the Remixer QS style page
+808e65e57bd Settings: Keep the original homepage as a style
+c193340f2ef Settings: Show the RR maintainer under Android version
+e17cd842e47 Settings: Declare the Remixer UDFPS activity
+f3de04cb19d Settings: Declare the Remixer fingerprint picker
+44b4c0b04e1 Settings: finish face intro when vendor enroll returns skip
+ac9a0ecb750 Settings: Finish hidden face intro after vendor enroll
+02cf60737b3 Settings: Skip AOSP face intro when vendor enroll is set
+9237e6cb958 Settings: Title the homepage device group Extra settings
+044dc887301 Settings: Add a device group under the homepage header and drop the footer
+dd8d7b9ed95 Settings: Redesign the homepage
+5e2c4b02c9e Settings: Use the collapsing toolbar theme for Remixer pages
+be8268e8ef7 Settings: Keep Remixer section fragments and give Remixer its icon
+c81597d3d06 Settings: Compile Remixer and its spoofing screens
+b1f6d90213e Settings: default Lineage min refresh picker to 1 Hz
+
+   * packages/apps/SetupWizard
+da81540 SetupWizard: Keep the first-boot accent
+9a97cc3 SetupWizard: Rename the ROM to Resurrected Remix
+ba13041 SetupWizard: Call the OS Resurrection Remix
+
+   * packages/modules/Bluetooth
+be08072773 btif_av: Don't restart the session for a game context the codec ignores
+
+   * packages/services/OmniJaws
+53d8d4a OmniJaws: Add more translations
+
+   * tools/extract-utils
+79c6e62 extract-utils: Point the multi-device example at vendor/rr
+
+   * vendor/extras
+5860dda extras: Add more translations
+
+   * vendor/rr
+0a7ed8ff rr: Add more translations
+d34cb9fb nowplaying: Turn on ASI's extended Now Playing
+1a702d48 rr: Don't count "common" as a device in the changelog
+404fc85f nowplaying: Turn Now Playing on once ASI is ready
+d4986e9e nowplaying: Switch Now Playing on again
+a96967cd config: Give ASI the speech pack list
+8370900b config: Gate official builds on RR's private platform key
+b6b87788 nowplaying: Drop the history redirect flag
+feaac045 nowplaying: Open the song history without Play's app
+6ec60b0b soong: Fix generated_kernel_includes Bazel cache corruption and error handling
+39f8c1b6 nowplaying: Keep the flags as local overrides
+faa53847 kernel: Rebuild only when the kernel trees' git state changes
+745a7340 rr: Enable MinMode display brightness cap flag
+d5967e58 rr: Read repo-synced projects in the changelog
+c05f70cc rr: Enable AOD MinMode globally in SystemUI overlay
+b70b7d80 rr: Count RR's repos in full in a synced tree's changelog
+04bf0729 config: Add debug persist prop
+634120db soong: Conditionally spoof ro.product.first_api_level to 32 [1/2]
+811ab8a2 overlays: Enable the QR code scanner on GMS builds
+78dadff0 overlay: Leave Wi-Fi verbose logging to the developer option
+e642d603 config: Let devices set their own default sounds
+1fd25e1e config: Declare One UI's Now Bar feature
+dabfe509 config: Build official only with RR's own keys, from vendor/rr-priv/keys
+cb9449f9 config: Build official only with the private keys, and the Updater, Report a bug and Stitch only into official builds
+34635cc0 vendor: Add more prebuilt apps to clone apps exemption list
+1974f4bf config: dexpreopt gamespace
+25320ea0 config: Build GameSpace
+c10d31b5 overlay: Use AOSP's deep Doze timing
+96667929 overlay: Tell Setup Wizard that gestures are the default
+51544d55 nowplaying: Leave Now Playing for the user to switch on
+725f69d2 rr: Stop publishing the Pixel canary fingerprint
+e334871a rr: Leave Android 17's volume, power and lock screen blur flags off
+d2a7c8b7 rr: Keep other devices' repos out of the changelog
+c919d92d rr: Ship Lawnicons as Launcher3's themed icon map
+a93b0025 Import themed icons from lawnicons
+33c2903f overlay: Updates from lawnicons 2.6.0
+da032e3b Initial vendor checkout for stable release
+0db64c79 rr: Remove RR_VERSION and ro.rr.version
+95c0aeb8 rr: Read the OTA device fields from vendor/OTA/device
+2791c539 rr: Drop overlay product variants that have no default
+e3a1d788 common: Add the translations overlay
+f4205c27 rr: Add more translations
+0f2f86ed rr: Translate into the remaining Android languages
+9e330867 rr: Translate into European Portuguese and Traditional Chinese
+962e8e56 rr: Translate into French, Turkish and Simplified Chinese
+b16f62a5 rr: Translate into Russian, Indonesian and German
+56cffcd6 rr: Translate into Spanish and Brazilian Portuguese
+3cd7f5da rr: Add translations
+c8fcbb34 overlay: dps: update device config overrides
+f8263641 config: Keep 2M of logcat per buffer for bug reports
+165ae849 overlay: Enter deep Doze half an hour after the screen goes off, not three minutes
+f48ce65e config: Speed-compile Settings
+7ef23519 config: Drop the stale DSP source flag from SimpleDeviceConfig
+70aca850 nowplaying: Let ASI write its switch through PCS
+2d4bc59a config: Export TARGET_USES_OPLUS_CLEARVOICE to soong
+7c51a51e envsetup: Run a device's setup_kernel.sh in build_kernel
+56d4c7c9 config: Remove Seedvault
+e019d2c5 overlay: Default to the Google backup transport
+4f52ee7c rr: Build Sense face unlock on phones without their own face service
+5ba94ffb rr: Add the Flatline welcome screen to Pixel Setup
+25560e25 nowplaying: Turn listening on through ASI's own switch
+33413d34 nowplaying: Listen through the sound trigger model and drop the QS tile
+49ddc144 rr: Add the bug report app
+fa531744 rr: Run background dex2oat with four threads
+1a9f5cf7 rr: Point OTA download links at dl.resurrectedremix.com
+826bdcb7 config: Turn on the gestural navbar overlay on first boot
+f521bd67 rr: Leave Launcher3 blur_on_more_surfaces off
+71ed21c4 config: Keep RR apps out of clone profiles
+a6465fdf config: Let apps see Play services and the Play Store
+73f4f05f config: Enable Now Playing through ASI
+e0091ddd config: Turn on Now Playing
+41defc0d config: Keep background dex2oat to two threads
+45734265 config: Boot into RR red with gesture navigation
+a9e6db14 Enable background blur support by default
+39776d91 rr: Enable Android 17 blur on volume, power, lock screen and Launcher3
+987167c0 config: Use Evo's bluejay canary fingerprint to test Evo's spoofing
+80ad5df2 config: Update the bluejay beta fingerprint to CP41.260831.016
+b6b40aeb config: Require the private keys on official builds
+bd8b1760 Drop committed Python bytecode and ignore __pycache__
+887052d9 config: Keep Gallery2
+2499e1bc overlay: Point Smartspace at Android System Intelligence
+befa0a72 bootanimation: Drop Lineage's generated animation
+a4c42652 config: Inherit the themes from vendor/extras
+dc27aa23 prebuilt: Drop the unused classic boot animation
+ef4e2f82 prebuilt: Move the RR font files to vendor/extras
+7176c378 overlay: Move the default wallpaper and accent to vendor/extras
+4e91babf config: Drop Lineage's boot animation
+8498a096 config: Ship the boot animation styles
+c0eacef0 rr: Fit the default wallpaper to phone screens
+cb37d027 rr: Default to the crimson RR wallpaper
+bcb38a5c rr: Start on the Resurrected accent
+d37e65b9 rr: Write the changelog as a text file like AlphaDroid
+06f3d618 rr: Hide Pixel Clear Calling from Sound settings
+3ca05630 rr: Drop boot I/O prefetch
+4019df8b rr: Turn on boot I/O prefetch and the USAP pool
+230a7772 config: Take the fonts from vendor/extras
+f147b95d rr: Build the OTA json the way AlphaDroid does
+962c1505 config: Spoof BuildFingerprint as Pixel Beta
+5572e53e rr: Ship Stitch
+9168a60c rr: Point Pixel Setup at Launcher3
+89dc7817 pixel-style: bp4a overlay updates
+3ff6b8e9 pixel-style: Theme SetupWizard with Expressive UI
+815b44b3 rr: Read the OTA changelog from the standalone RR repos
+3b3340e0 rr: Ship LMOFreeform
+289843b2 rr: Make the Compose media flag read-only
+1a3d9265 rr: Enable Compose media controls
+d163baf2 rr: Write the OTA json with a changelog
+9322bc11 rr: Add RR_MAINTAINER and the build variant prop
+af50427b rr: Print a build banner when bacon finishes
+ce8ab86c rr: Use zstd for full OTA payloads
+c8f365f7 rr: Build the UDFPS icons and animations on UDFPS devices
+41f041be rr: Build the RR fonts, OmniStyle and OmniJaws for full phones
+17ba3bb0 rr: Drop the version number from the zip and About phone
+5eaa20a3 rr: Build as OFFICIAL by default
+d6de1f1d rr: Rename the ROM to Resurrected Remix
+21e48779 rr: Ship Vivi Music and RR Wallpapers
+4f5f72c3 rr: Include GMS on full builds
+23f5387a vendor: Rebrand the Lineage 24 vendor tree as Resurrection Remix
+
+====================
+     12-11-2026
+====================
+
+   * frameworks/base
+a4bda72d6f2e SystemUI: Let the accessory popup act on the pairing
+a16ceec977a2 SystemUI: Show a popup for Lineage accessories
+
+   * lineage-sdk
+7c63fd71 lineage-sdk: Implement Lineage accessories service
+22ddc9f2 lineage-sdk: Include all AIDL source files
+
+   * packages/apps/Dialer
+f09a1cd56 Dialer: Use Notification.CallStyle for call notifications
+
+   * packages/apps/LineageParts
+a53f0b9 accessories: Add keyboard and stylus tiles
+5f62684 accessories: Request Bluetooth when enabling a pen
+998400f LineageParts: Initial accessories support
+
+   * packages/apps/Remixer
+995cf57 Remixer: Add the Now Playing page
+16b56ed Remixer: Preserve default Pixel Props targets on open, toggle, and reset
+
+   * packages/apps/Settings
+9f6fb1c1bd1 fix(A11ySuW): Unintended sync between Display and Font size sliders
+3e246421638 feat(A11ySuW): Commit font size selection on SliderItem interaction
+2eb03adfe34 chore(A11ySuW): Refactor FontSize touch flow into standalone
+04afeebaf99 feat(A11ySuW): Commit display size selection on SliderItem interaction
+fdb6a2cfc86 chore(A11ySuW): Refactor DisplaySize touch flow into standalone
+
+   * packages/apps/SetupWizard
+9671c5a SetupWizard: Allow tapping the card to toggle black theme
+7c00960 SetupWizard: Switch to material3 calendar icon
+
+   * vendor/extras
+3109a4d themes: wallpapers: Ask which screen to set
+
+   * vendor/gms
+c108da66 gms: Turn on cinematic wallpapers
+
+====================
+     12-10-2026
+====================
+
+   * lineage-sdk
+0c3ed296 sdk: Kill Trust onboarding screen
+
+   * lineage/scripts
+9b63eee build-webview: Update default webview to 159.0.8154.80
+
+   * packages/apps/LineageParts
+ec1dbfb LineageParts: Kill Trust onboarding screen
+
+   * packages/apps/Remixer
+d5ff093 Remixer: Back up the screen-off animation style
+0e5d9da Remixer: Add the screen-off animation page
+e35cb2a Remixer: Group Pie controls and the Now Bar list
+0cd1d54 Remixer: Group the section pages into categories
+70bf3a6 Remixer: Add the vivid accent switch
+c360d56 Remixer: Add the Icon colors page
+5512456 Remixer: Add the Back arrow page
+f7bee9d Remixer: Back up the back gesture arrow and vibration switches
+
+====================
+     12-09-2026
+====================
+
+   * frameworks/base
+d95292d72f24 ActivityStarter: Don't use remote transitions across displays
+
+====================
+     12-08-2026
+====================
+
+   * packages/apps/Remixer
+f5e3ecb Remixer: Island: Read the sample name through the view
+2892bcd Remixer: Ring Sync: Stop stepping once a miss ends the game
+1a24e6e Remixer: Add an After unlocking option
+bfd88f3 Remixer: Add signal, Wi-Fi and battery size sliders
+
+   * vendor/gms
+8ec11de1 gms: Use Google's speech recognizer by default
+
+   * vendor/rr
+be774b63 config: Copy Lineage accessories permissions
+
+====================
+     12-07-2026
+====================
+
+   * frameworks/base
+0b1c5b5a9e5f Keyguard: Accept PIN digits from keyboard layout character map
+
+   * manifest
+a2588e7 manifest: Fork ImsStack
+
+   * packages/apps/Remixer
+291bf04 Remixer: Add RR Island thickness slider and rename cutout slider
+
+   * packages/apps/Settings
+2d97150bba9 Settings: Add accessories part
+
+   * packages/modules/Bluetooth
+c5517a65a8 a2dp: Cap AAC offload bit rate to the peer MTU
+
+   * vendor/rr
+a0465dc2 release: Bump Security String to 2026-12-01
+
+====================
+     12-06-2026
+====================
+
+   * build/make
+3ba6bd9412 tools: add strip-method-bodies
+a5d4ebb983 core: Use 0 compression when creating the target_files package
+
+   * frameworks/av
+a4cbc7eac8 For HIDL HAL, all supported device should be routable.
+3d19c22f51 Revert "audiopolicy: Preserve HIDL routability for dynamic devices"
+
+   * lineage/scripts
+889ef85 aosp-merger: Fix clean merges marked as nochange
+
+   * packages/apps/AppLocker
+11bf1c1 applocker: Do not export the unlock prompt
+
+   * packages/apps/Remixer
+0b7e751 Remixer: TrickyStore: Add an auto-add switch for new apps
+da110c4 Remixer: Auto-fetch the Pixel 6a default fingerprint
+0c749db Remixer: Depth: Give the page's dialogs Material 3 colours
+34c119d Remixer: Depth: Pick any lock screen clock and adjust it
+624a448 Remixer: Group the lock screen page by topic
+2bc5caa Remixer: Fix the depth subject cut keeping the whole wallpaper
+26b0b44 Remixer: Cut the depth subject out automatically
+e4fb510 Remixer: Run the depth segmenter on the CPU for the alpha only
+7c41fff Remixer: Read the segmenter's models from Magic Portrait in place
+f546b13 Remixer: Move the portrait segmenter into the depth package
+4758fc2 Add model based auto depth wallpaper [1/2]
+370188a Remixer: Hide other apps' overlays over the subject studio
+26aca32 Remixer: Add AOD MinMode toggle under Always-on display
+87ddc39 Remixer: Save the depth subject from its own copy of the cut-out
+4a83ff3 Remixer: Keep the depth subject id out of backups
+7171cc3 Remixer: Take shared images in the subject studio
+88fa50c Remixer: Add the depth wallpaper page
+a1d27bf Remixer: Add the depth subject studio
+0a242f9 Remixer: Add Cast, Low Battery, DND, and Clipboard chips and live v2 stage preview parity
+46be96b Remixer: Add RR Island v2 gesture modes, EdgeSweep customizer, surface/density, and smart behavior
+
+   * packages/apps/Sandbox
+3b6d28f sandbox: Lock the Sandbox app itself [2/2]
+
+====================
+     12-05-2026
+====================
+
+   * manifest
+4843590 manifest: Add bazel kernel platform 6.1
+
+   * packages/apps/Remixer
+792ae62 Remixer: Keep the AOD modes and Tap to show ambient in step
+de508d1 Remixer: Keep the Workbench shortcut out of other Settings tasks
+7e4ee14 Remixer: Disable the Workbench shortcut while the feature is off
+dcbe08a Remixer: Keep AOD schedule and Nightstand state out of backups
+a9d69c7 Remixer: Drop Evolution and Lunaris from two comments
+7ed7b73 Remixer: Load UDFPS icons and animations from Resurrection
+459ddee Remixer: Remove the Depth wallpaper page
+58c1d8a Remixer: Add Sweep preview button to RR Island Look card
+f3ca5e6 Remixer: Expand RR Island activity chips and card controls
+
+   * tools/extract-utils
+cb18917 extract_utils: Drop misleading `OVERRIDES` support for libs
+
+   * vendor/extras
+57efd5c udfps: Use Resurrection package names
+
